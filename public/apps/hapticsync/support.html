@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support – HapticSync</title>
+    <meta name="description" content="HapticSync help and contact.">
+    <meta name="apple-itunes-app" content="app-id=6743813963">
+    <link rel="icon" type="image/png" href="/assets/images/apps/favIcon.png">
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="stylesheet" href="/styles/app-pages.css">
+</head>
+<body>
+    <header class="app-header">
+        <nav class="app-header-content">
+            <a class="home" href="/apps/hapticsync"><img src="/assets/images/apps/hapticsync.png" alt="">HapticSync</a>
+            <a href="/apps/hapticsync/support" class="active">Support</a>
+            <a href="/apps/hapticsync/privacy">Privacy</a>
+            <a href="/apps/hapticsync/terms">Terms</a>
+        </nav>
+    </header>
+
+    <main class="app-page">
+        <article class="doc">
+            <h1>Support</h1>
+            <p class="updated">Last updated: 5 December 2026</p>
+            <h2>Contact</h2>
+            <p>Questions, problems or ideas: email <a href="mailto:konstantinos.meletiou@gmail.com?subject=HapticSync%20Support">konstantinos.meletiou@gmail.com</a>, or use "Send Feedback" in the app's ··· menu. Please include your device model and OS version.</p>
+            <h2>I don't feel anything when I play a pattern</h2>
+            <ul>
+                <li>Haptics play on iPhone only. On iPad and Mac you can design patterns, and play them on a connected iPhone: ··· › Connect Device.</li>
+                <li>Check that System Haptics are on: Settings › Sounds &amp; Haptics.</li>
+                <li>Low Power Mode and a very low battery can weaken or turn off haptics.</li>
+            </ul>
+            <h2>A continuous event feels too short or too weak</h2>
+            <p>Check the event's Fade In and Fade Out, and its Intensity. In "Advanced: Core Haptics Envelope", a high Attack makes the vibration ramp up very slowly, so a short event may barely be felt; the editor warns you when that happens, and Reset Envelope sets it back. Fade In and Fade Out are exact and play as drawn.</p>
+            <h2>Exporting and HapticSync Pro</h2>
+            <ul>
+                <li>Export from the Export button at the top: an .ahap file for Core Haptics, or Kotlin code and JSON for Android.</li>
+                <li>Your first 3 exports are free; after that, exporting is part of HapticSync Pro, a one-time purchase. If you installed HapticSync before version 2.1, exports stay free for you.</li>
+                <li>Bought Pro on another device, or reinstalled? Open the purchase screen and tap Restore Purchase. Pro works on every device with the same Apple Account, and with Family Sharing.</li>
+            </ul>
+            <h2>Using an exported .ahap in your app</h2>
+            <p>Add the file to your Xcode project and play it with Core Haptics: <code>try engine.playPattern(from: url)</code> on a started <code>CHHapticEngine</code>. Patterns with Fade In or Fade Out are written as short steps, so they play the same in your app as in HapticSync.</p>
+            <h2>Android</h2>
+            <p>The Kotlin code plays the pattern with <code>VibrationEffect.createWaveform</code> and needs Android 8.0 or later. Devices without amplitude control play every step at full strength. How it feels depends on the phone's vibration motor.</p>
+        </article>
+    </main>
+
+    <footer class="app-footer">
+        <span>© 2026 Konstantinos Meletiou</span>
+        <a href="/apps/hapticsync/support">Support</a>
+        <a href="/apps/hapticsync/privacy">Privacy Policy</a>
+        <a href="/apps/hapticsync/terms">Terms of Use</a>
+        <a href="/">kmeletiou.me</a>
+    </footer>
+</body>
+</html>
