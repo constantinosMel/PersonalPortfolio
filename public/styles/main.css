@@ -1396,3 +1396,13 @@ footer {
 .app-legal-links a:hover {
     color: var(--text-color);
 }
+
+.app-unavailable {
+    display: inline-block;
+    margin-top: 0.75rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 2rem;
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    border: 1px solid currentColor;
+}
