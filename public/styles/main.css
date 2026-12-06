@@ -1382,3 +1382,17 @@ footer {
         margin: 2rem auto 1.5rem;
     }
 } 
+/* Support / privacy / terms links under an app card */
+.app-legal-links {
+    margin-top: 0.75rem;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.app-legal-links a {
+    color: var(--text-secondary);
+}
+
+.app-legal-links a:hover {
+    color: var(--text-color);
+}
