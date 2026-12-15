@@ -33,14 +33,19 @@
             </ul>
 
             <h2>Playing on your own phones</h2>
-            <p>In Palermo and Impostor you can choose to let players see their secret role or word on their own phones. The narrator's phone shows a QR code and a 6-digit PIN, and players open a web page (funfriends-4773f.web.app) without installing anything. Only in this mode, the following is stored on Google Firebase servers in the European Union (Cloud Firestore):</p>
+            <p>In Palermo, Impostor, Sketch It! and Backwards! you can choose to let players use their own phones. The narrator's phone shows a QR code and a 6-digit PIN, and players open a web page (funfriends-4773f.web.app) without installing anything. Only in this mode, the following is stored on Google Firebase servers in the European Union (Cloud Firestore):</p>
             <ul>
                 <li>the game's PIN, which game it is, the language, the rules chosen and its progress (who is out, who won);</li>
                 <li>the name each player types on the join page;</li>
-                <li>each player's secret role or word, which only that player and the narrator's phone can read.</li>
+                <li>each player's secret role or word, which only that player and the narrator's phone can read;</li>
+                <li>in Sketch It!, the drawing of the current turn, so the other players can watch it;</li>
+                <li>in Backwards!, the short voice recording of the current turn, which only the player who recorded it and the narrator's phone can read.</li>
             </ul>
             <p>To keep each game private, the app and the join page sign in to Firebase anonymously. This creates a random identifier with no name, email or phone number attached. Nobody can list or search the games; you need the PIN to see one. Each game is deleted from the servers when the narrator ends it. The join page also remembers the name you typed in your own browser, so you don't have to type it again; you can clear it with your browser's site data.</p>
             <p>If you play on one phone, none of this is used and nothing about your game leaves your phone.</p>
+
+            <h2>Microphone</h2>
+            <p>Backwards! asks for the microphone so you can record a phrase. Recordings are used only to play them backwards during the game: they are kept in the app's memory and discarded when the game ends. They are sent to the servers only when you play on your own phones (see above), and are deleted from there with the game.</p>
 
             <h2>Game content updates</h2>
             <p>The app downloads new cards and word lists from Firebase Remote Config, so we can fix and add content without an app update. To do this, Firebase uses a random installation identifier and standard device information (app version, iOS version, country). It does not receive player names or anything you type.</p>
