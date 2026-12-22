@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Someone shared a haptic with you – HapticSync</title>
+    <meta name="description" content="Open it on your iPhone to feel it.">
+    <meta property="og:title" content="A haptic for you to feel">
+    <meta property="og:description" content="Open it on your iPhone to feel it.">
+    <meta property="og:image" content="https://kmeletiou.me/assets/images/apps/hapticsync.png">
+    <meta name="robots" content="noindex">
+    <!-- The haptic is in this page's address: don't pass it on to other sites -->
+    <meta name="referrer" content="no-referrer">
+    <meta name="apple-itunes-app" content="app-id=6743813963, app-clip-bundle-id=com.kmeletiou.HapticSync.Clip, app-clip-display=card">
+    <link rel="icon" type="image/png" href="/assets/images/apps/favIcon.png">
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="stylesheet" href="/styles/app-pages.css">
+    <style>
+        #pattern { display: block; width: 100%; max-width: 420px; height: 110px; margin: 1.5rem auto; border-radius: 12px; background: rgba(127, 127, 127, .12); }
+        #open { display: inline-block; margin: 0 0 1.25rem; padding: .8rem 1.6rem; border-radius: 12px; background: #e0533d; color: #fff; font-weight: 600; text-decoration: none; }
+        [hidden] { display: none !important; }
+    </style>
+</head>
+<body>
+    <main class="app-page">
+        <div class="app-hero">
+            <img class="app-icon" src="/assets/images/apps/hapticsync.png" alt="HapticSync app icon">
+            <h1 id="name">Shared Haptic</h1>
+            <p id="about">Open it on your iPhone to feel it.</p>
+            <svg id="pattern" viewBox="0 0 420 110" preserveAspectRatio="none" role="img" aria-label="The haptic's timeline" hidden></svg>
+            <p><a id="open" hidden>Open in HapticSync</a></p>
+            <a href="https://apps.apple.com/app/hapticsync-vibration-studio/id6743813963"><img class="app-store-badge" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store"></a>
+        </div>
+    </main>
+
+    <footer class="app-footer">
+        <span>© 2026 Konstantinos Meletiou</span>
+        <a href="/apps/hapticsync">HapticSync</a>
+        <a href="/apps/hapticsync/privacy">Privacy Policy</a>
+        <a href="/apps/hapticsync/terms">Terms of Use</a>
+    </footer>
+
+    <script type="module">
+        import { readHaptic } from '/js/haptic-link.js';
+        const $ = id => document.getElementById(id);
+        const text = new URLSearchParams(location.search).get('h');
+        try {
+            const haptic = await readHaptic(text);
+            if (haptic.name) $('name').textContent = haptic.name;
+            const svg = $('pattern');
+            for (const e of haptic.events) {
+                const bar = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+                const height = Math.max(2, e.intensity * 98);
+                bar.setAttribute('x', 6 + e.time / haptic.duration * 408);
+                bar.setAttribute('y', 104 - height);
+                bar.setAttribute('width', Math.max(2, e.duration / haptic.duration * 408));
+                bar.setAttribute('height', height);
+                bar.setAttribute('fill', e.continuous ? 'rgba(52, 168, 83, .6)' : '#3b82f6');
+                svg.append(bar);
+            }
+            svg.removeAttribute('hidden');
+        } catch (error) {
+            // An old browser can't unpack the link, but the app still can
+            if (error.message === 'damaged') $('about').textContent = 'This link is incomplete or damaged. Ask for it again.';
+        }
+        if (text && $('about').textContent.startsWith('Open') && /iPhone|iPad|Macintosh/.test(navigator.userAgent)) {
+            $('open').href = 'hapticsync://share?h=' + encodeURIComponent(text);
+            $('open').hidden = false;
+        }
+    </script>
+</body>
+</html>

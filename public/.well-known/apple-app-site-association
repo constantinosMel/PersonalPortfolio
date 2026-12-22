@@ -4,5 +4,22 @@
       "B6N88MF9V4.com.kmeletiou.HapticSync.Clip",
       "B6N88MF9V4.com.kmeletiou.FunFriendsGames.Clip"
     ]
+  },
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "B6N88MF9V4.com.kmeletiou.HapticSync"
+        ],
+        "components": [
+          {
+            "/": "/hs",
+            "?": {
+              "h": "?*"
+            }
+          }
+        ]
+      }
+    ]
   }
 }
