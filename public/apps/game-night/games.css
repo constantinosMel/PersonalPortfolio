@@ -65,3 +65,4 @@ h1 { hyphens: auto; }
 .lang { color: var(--ink2); font-weight: 600; text-decoration: none; font-size: .95rem; }
 .small-print { font-size: .85rem; color: var(--ink2); }
 .steps + h3 { margin-top: 1.2rem; }
+.steps.ideas li { counter-increment: none; padding-left: 1rem; } .steps.ideas li::before { content: none; } .steps.ideas h3 a { color: var(--ink); }
