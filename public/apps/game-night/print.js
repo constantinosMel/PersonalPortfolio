@@ -4,8 +4,9 @@
   const form = document.getElementById('pick');
   const sheets = document.getElementById('sheets');
   const summary = document.getElementById('summary');
+  const U = D.ui;
   const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-  const brand = '<div class="brand">Βραδιά Παρέας · kmeletiou.me</div>';
+  const brand = `<div class="brand">${U.brand}</div>`;
 
   function sizeClass(text) { return text.length > 90 ? ' xlong' : text.length > 38 ? ' long' : ''; }
 
@@ -23,15 +24,15 @@
     const pages = [];
     for (let i = 0; i < cards.length; i += 9) pages.push(`<section class="sheet">${cards.slice(i, i + 9).map(cardHTML).join('')}</section>`);
     sheets.innerHTML = pages.join('');
-    summary.textContent = `${cards.length} κάρτες · ${pages.length} ${pages.length === 1 ? 'σελίδα' : 'σελίδες'}`;
+    summary.textContent = `${cards.length} ${U.cards} · ${pages.length} ${pages.length === 1 ? U.page : U.pages}`;
   }
 
   if (D.palermo) {
     const P = D.palermo;
-    form.innerHTML = `<label>Παίκτες <input type="number" id="n" min="6" max="16" value="10"></label>
-      <label><input type="checkbox" id="doctor" checked> Γιατρός</label>
-      <label><input type="checkbox" id="script" checked> Κάρτα αφηγητή</label>`;
-    const role = (key, killer) => ({ html: `<div class="card role${killer ? ' killer' : ''}"><div class="top">Παλέρμο</div>
+    form.innerHTML = `<label>${U.players} <input type="number" id="n" min="6" max="16" value="10"></label>
+      <label><input type="checkbox" id="doctor" checked> ${U.doctor}</label>
+      <label><input type="checkbox" id="script" checked> ${U.script}</label>`;
+    const role = (key, killer) => ({ html: `<div class="card role${killer ? ' killer' : ''}"><div class="top">${U.game}</div>
       <div class="emoji">${{ revealedKiller: '🔪', hiddenKiller: '🗡️', informant: '👀', doctor: '🩺', citizen: '🏠' }[key]}</div>
       <div class="text">${esc(P.names[key])}</div><div class="blurb">${esc(P.blurbs[key])}</div>${brand}</div>` });
     const update = () => {
@@ -44,7 +45,7 @@
       if (doctor) cards.push(role('doctor'));
       while (cards.length < n) cards.push(role('citizen'));
       if (document.getElementById('script').checked) {
-        cards.push({ html: `<div class="card script"><div class="top">Αφηγητής · η σειρά της νύχτας</div>
+        cards.push({ html: `<div class="card script"><div class="top">${U.narrator}</div>
           <ol>${P.narrator.map(l => `<li>${esc(l)}</li>`).join('')}</ol>${brand}</div>` });
       }
       render(cards);
