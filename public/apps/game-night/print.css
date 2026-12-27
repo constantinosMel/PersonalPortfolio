@@ -1,0 +1,42 @@
+/* Printable Game Night cards: A4, 3 × 3 poker-size cards (63 × 88 mm) per sheet, dashed cut lines. */
+:root { --ink: #202C52; --ink2: #536080; --primary: #324EAD; --soft: #DBE5FA; --sun: #FFDB9B; --truth: #DBE5FA; --dare: #FFE1D6; --killer: #18272B; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #EAF0FA; color: var(--ink); font: 16px/1.5 ui-rounded, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.controls { max-width: 820px; margin: 0 auto; padding: 1.25rem; }
+.controls a { color: var(--primary); }
+.controls h1 { margin: .4rem 0; font-size: 1.7rem; }
+#pick { display: flex; flex-wrap: wrap; gap: .4rem .9rem; margin: .8rem 0; }
+#pick label { background: #fff; border: 1.5px solid #AEBBD2; border-radius: 999px; padding: .25rem .7rem; cursor: pointer; }
+#pick input[type=number] { width: 4rem; font: inherit; }
+#print { font: inherit; font-weight: 700; padding: .55rem 1.2rem; border-radius: 999px; background: var(--primary); color: #fff; border: 2px solid var(--ink); cursor: pointer; }
+#summary { color: var(--ink2); margin-left: .5rem; }
+
+.sheet { width: 210mm; height: 297mm; margin: 0 auto 1rem; background: #fff; padding: 16.5mm 10.5mm; display: grid;
+  grid-template-columns: repeat(3, 63mm); grid-auto-rows: 88mm; gap: 0; align-content: start; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+.card { border: .3mm dashed #9AA6BF; padding: 5mm; display: flex; flex-direction: column; overflow: hidden; position: relative; }
+.card .top { font-size: 8pt; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--ink2); }
+.card .text { flex: 1; display: flex; align-items: center; justify-content: center; text-align: center; font-weight: 800; font-size: 15pt; line-height: 1.2; overflow-wrap: anywhere; }
+.card .text.long { font-size: 11pt; font-weight: 700; }
+.card .text.xlong { font-size: 9.5pt; font-weight: 600; }
+.card ol { margin: 1.5mm 0 0; padding-left: 5mm; font-size: 8.5pt; line-height: 1.35; columns: 1; }
+.card ol.two { columns: 2; column-gap: 4mm; }
+.card ol.three { columns: 2; font-size: 6.8pt; line-height: 1.25; }
+.card.list .text { flex: none; font-size: 11.5pt; justify-content: flex-start; text-align: left; }
+.card .brand { margin-top: auto; padding-top: 1mm; font-size: 6.5pt; color: #9AA6BF; text-align: center; }
+.card.truth { background: var(--truth); }
+.card.dare { background: var(--dare); }
+.card.role .emoji { font-size: 30pt; text-align: center; margin-top: 4mm; }
+.card.role .text { flex: none; margin: 2mm 0; font-size: 16pt; }
+.card.role .blurb { font-size: 8.5pt; text-align: center; color: var(--ink2); flex: 1; }
+.card.role.killer { background: var(--killer); color: #FFF8EB; }
+.card.role.killer .blurb, .card.role.killer .top { color: #D1DCD9; }
+.card.script ol { font-size: 8pt; padding-left: 4mm; }
+
+@page { size: A4; margin: 0; }
+@media print {
+  body { background: #fff; }
+  .controls { display: none; }
+  .sheet { margin: 0; box-shadow: none; break-after: page; }
+  .card { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+@media screen and (max-width: 840px) { .sheet { zoom: .45; } }
