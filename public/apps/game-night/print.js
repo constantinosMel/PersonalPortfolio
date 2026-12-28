@@ -29,24 +29,29 @@
 
   if (D.palermo) {
     const P = D.palermo;
-    form.innerHTML = `<label>${U.players} <input type="number" id="n" min="6" max="16" value="10"></label>
+    form.innerHTML = `<label>${U.players} <input type="number" id="n" min="4" max="16" value="10"></label>
       <label><input type="checkbox" id="doctor" checked> ${U.doctor}</label>
       <label><input type="checkbox" id="script" checked> ${U.script}</label>`;
     const role = (key, killer) => ({ html: `<div class="card role${killer ? ' killer' : ''}"><div class="top">${U.game}</div>
-      <div class="emoji">${{ revealedKiller: '🔪', hiddenKiller: '🗡️', informant: '👀', doctor: '🩺', citizen: '🏠' }[key]}</div>
+      <div class="emoji">${{ revealedKiller: '🔪', killer: '🔪', hiddenKiller: '🗡️', informant: '👀', doctor: '🩺', citizen: '🏠' }[key]}</div>
       <div class="text">${esc(P.names[key])}</div><div class="blurb">${esc(P.blurbs[key])}</div>${brand}</div>` });
     const update = () => {
-      const n = Math.min(16, Math.max(6, +document.getElementById('n').value || 10));
-      const killers = n >= 15 ? 4 : n >= 12 ? 3 : 2;
-      const doctor = document.getElementById('doctor').checked;
-      const cards = [role('revealedKiller', true)];
+      const n = Math.min(16, Math.max(4, +document.getElementById('n').value || 10));
+      // 4–5 players: a small game, one killer and always a Doctor (as in the app).
+      const small = n <= 5;
+      const killers = small ? 1 : n >= 15 ? 4 : n >= 12 ? 3 : 2;
+      const doctorBox = document.getElementById('doctor');
+      doctorBox.disabled = small;
+      const doctor = small || doctorBox.checked;
+      const cards = [role(small ? 'killer' : 'revealedKiller', true)];
       for (let i = 1; i < killers; i++) cards.push(role('hiddenKiller', true));
-      cards.push(role('informant'));
+      if (!small) cards.push(role('informant'));
       if (doctor) cards.push(role('doctor'));
       while (cards.length < n) cards.push(role('citizen'));
       if (document.getElementById('script').checked) {
+        const lines = small ? P.narratorSmall : P.narrator;
         cards.push({ html: `<div class="card script"><div class="top">${U.narrator}</div>
-          <ol>${P.narrator.map(l => `<li>${esc(l)}</li>`).join('')}</ol>${brand}</div>` });
+          <ol>${lines.map(l => `<li>${esc(l)}</li>`).join('')}</ol>${brand}</div>` });
       }
       render(cards);
     };
