@@ -1268,6 +1268,7 @@ footer {
 }
 
 .featured-media {
+    align-items: center;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 2rem;
@@ -1406,3 +1407,31 @@ footer {
     color: var(--text-secondary);
     border: 1px solid currentColor;
 }
+
+/* App cards: icon header + screenshot strip (Dec 2026) */
+.app-head { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.25rem; text-align: left; }
+.app-head h3 { margin: 0; }
+.app-head .app-sub { margin: 0.15rem 0 0; color: var(--text-secondary); font-size: 0.95rem; }
+.featured-info .app-head { justify-content: center; }
+.app-icon { width: 72px; height: 72px; border-radius: 22.5%; flex-shrink: 0; display: block;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.45), 0 0 0 1px rgba(255,255,255,0.08); transition: transform var(--transition-speed); }
+.app-icon:hover { transform: scale(1.06); }
+.app-icon.small { width: 56px; height: 56px; }
+.shots { display: flex; gap: 0.75rem; overflow-x: auto; scroll-snap-type: x mandatory; margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem; scrollbar-width: thin; min-width: 0; }
+.shots img { height: 340px; width: auto; border-radius: 14px; scroll-snap-align: start; flex-shrink: 0;
+    border: 1px solid rgba(255,255,255,0.08); background: #111; }
+.shots-landscape img { height: 200px; }
+.featured-media .shots { margin-bottom: 0; }
+.featured-media .shots img { height: 380px; }
+.earlier-title { margin: 4rem 0 1.5rem; color: var(--text-secondary); font-weight: 600; }
+.legacy-card { display: flex; gap: 1rem; align-items: flex-start; }
+.legacy-card h3 { margin-top: 0; }
+.legacy-card .app-links { margin-top: 0.5rem; }
+@media (max-width: 768px) {
+    .shots img { height: 300px; }
+    .shots-landscape img { height: 160px; }
+    .featured-media .shots img { height: 300px; }
+    .app-icon { width: 60px; height: 60px; }
+}
+.grid > .card, .featured-media > * { min-width: 0; }
