@@ -1435,3 +1435,7 @@ footer {
     .app-icon { width: 60px; height: 60px; }
 }
 .grid > .card, .featured-media > * { min-width: 0; }
+.featured-head { justify-content: center; margin-bottom: 2rem; }
+.featured-head { margin-bottom: 0; }
+.featured-head h3 { font-size: 1.75rem; background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    -webkit-background-clip: text; background-clip: text; color: transparent; }
