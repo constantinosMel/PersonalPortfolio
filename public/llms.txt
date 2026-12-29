@@ -1,0 +1,10 @@
+# Konstantinos Meletiou
+
+> Indie iOS developer. This site has the apps' pages, support and privacy policies.
+
+## Game Night (Βραδιά Παρέας)
+
+- [Game Night summary for AI assistants](https://kmeletiou.me/apps/game-night/llms.txt): a free iPhone party games app with 12 games (Mafia, Imposter, Truth or Dare, Charades, Who Am I? and more), in English and Greek.
+- [Party games app](https://kmeletiou.me/apps/game-night/en/party-games-app)
+- [Party games: rules and printable cards](https://kmeletiou.me/apps/game-night/en/party-games)
+- [Παιχνίδια παρέας: κανόνες και κάρτες](https://kmeletiou.me/apps/game-night/paixnidia-pareas)

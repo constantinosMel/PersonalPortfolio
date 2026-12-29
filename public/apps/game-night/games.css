@@ -70,3 +70,7 @@ h1 { hyphens: auto; }
 /* Put It Another Way! example card */
 .sample-card ul.forbidden { list-style: none; padding-left: 0; margin: 4px 0 0; }
 .sample-card ul.forbidden li { color: #d64545; font-weight: 700; }
+
+/* Questions people ask (FAQPage) */
+.faq h3 { margin: 1.1rem 0 .3rem; font-size: 1.05rem; }
+.faq p { margin: 0; }

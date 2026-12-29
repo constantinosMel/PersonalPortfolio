@@ -1,0 +1,37 @@
+# Game Night (Βραδιά Παρέας)
+
+> Game Night: Imposter & Mafia (Greek: Βραδιά Παρέας) is a free iPhone app with no ads and no account: 12 party games on one phone, in English and Greek, for 2 to 15 players (Mafia needs at least 4). In Mafia, Imposter, Sketch It! and Backwards!, players can also join from their own phones by scanning a QR code, on any phone, with no app. Made by Konstantinos Meletiou.
+
+App Store: https://apps.apple.com/app/id6450798413
+
+## Games
+
+- [Mafia (Palermo)](https://kmeletiou.me/apps/game-night/en/mafia) (Greek: Παλέρμο): A game of secret roles, bluffing and arguing for 4–16 players, best with 7–15. Killers hide among the citizens. One player narrates, or let the app narrate out loud so everyone can play. 4–16 players. [Printable cards](https://kmeletiou.me/apps/game-night/en/print/mafia)
+- [Imposter](https://kmeletiou.me/apps/game-night/en/imposter) (Greek: Ο Παρείσακτος (Impostor)): Everyone gets the same secret word except one player. Each of you says a word that fits it. Find the imposter before they guess the word. 3–15 players.
+- [Truth or Dare](https://kmeletiou.me/apps/game-night/en/truth-or-dare) (Greek: Θάρρος ή Αλήθεια): Take turns choosing: truth (answer a question) or dare (do a challenge right there). 2+ players. [Printable cards](https://kmeletiou.me/apps/game-night/en/print/truth-or-dare)
+- [Charades](https://kmeletiou.me/apps/game-night/en/charades) (Greek: Παντομίμα): One player acts it out without words, and their team guesses before time runs out. 4+ players, in teams. [Printable cards](https://kmeletiou.me/apps/game-night/en/print/charades)
+- [Say Them All!](https://kmeletiou.me/apps/game-night/en/say-them-all) (Greek: Πες τα όλα!): You hear a topic, like “Name… countries in Europe”, and your team shouts out as many answers as it can before time runs out. 4+ players, in teams. [Printable cards](https://kmeletiou.me/apps/game-night/en/print/say-them-all)
+- [Sketch It!](https://kmeletiou.me/apps/game-night/en/sketch-it) (Greek: Ζωγράφισέ το!): One player draws the word and their team tries to guess it before time runs out. 4+ players, in teams. [Printable cards](https://kmeletiou.me/apps/game-night/en/print/sketch-it)
+- [Backwards!](https://kmeletiou.me/apps/game-night/en/backwards) (Greek: Ανάποδα!): Record a phrase. The other team hears it played backwards, and one of them copies the sounds as closely as they can. The copy is played backwards too, and the whole team guesses what it really says. 4+ players, in teams.
+- [One Vowel](https://kmeletiou.me/apps/game-night/en/one-vowel) (Greek: Ένα Φωνήεν): Describe the secret word to your team, but swap every vowel for the one on the card. 4+ players, in teams. [Printable cards](https://kmeletiou.me/apps/game-night/en/print/one-vowel)
+- [Put It Another Way!](https://kmeletiou.me/apps/game-night/en/put-it-another-way) (Greek: Πες το αλλιώς!): Describe the word to your team without saying it or any of the five red words on the card. Let one slip, and the other team buzzes. 4+ players, in teams. [Printable cards](https://kmeletiou.me/apps/game-night/en/print/put-it-another-way)
+- [Who Am I?](https://kmeletiou.me/apps/game-night/en/who-am-i) (Greek: Ποιος είμαι;): Hold the card (or the phone) on your forehead without looking. Your friends give clues and you guess. 2+ players. [Printable cards](https://kmeletiou.me/apps/game-night/en/print/who-am-i)
+- [Hot Potato](https://kmeletiou.me/apps/game-night/en/hot-potato) (Greek: Καυτή πατάτα): Answer the challenge fast and pass the phone on before it burns. 3+ players. [Printable cards](https://kmeletiou.me/apps/game-night/en/print/hot-potato)
+- [Who’s Most Likely To…](https://kmeletiou.me/apps/game-night/en/most-likely-to) (Greek: Ποιος είναι πιο πιθανό…): Read the card and, on three, everyone points at whoever fits best. 3+ players. [Printable cards](https://kmeletiou.me/apps/game-night/en/print/most-likely-to)
+
+## Guides
+
+- [Carnival party games](https://kmeletiou.me/apps/game-night/en/carnival-party-games): Games for a carnival, Mardi Gras or fancy dress party: Who Am I?, Charades, Mafia and more, with free printable carnival cards.
+- [Party games app](https://kmeletiou.me/apps/game-night/en/party-games-app): Mafia, Imposter, Truth or Dare, Charades and 8 more party games in one iPhone app. Free, with no ads, for 2 to 15 players.
+- [New Year’s Eve party games](https://kmeletiou.me/apps/game-night/en/new-years-eve-party-games): Games for New Year’s Eve: Who Am I?, Charades, Truth or Dare and Who’s Most Likely To, with free printable New Year cards.
+- [Games for two](https://kmeletiou.me/apps/game-night/en/games-for-two): Games for two: Truth or Dare for couples, Who Am I?, Sketch It!, Put It Another Way! and Charades, with rules and printable cards.
+- [Games for 3–4 people](https://kmeletiou.me/apps/game-night/en/games-for-small-groups): Games for 3 or 4 people: Imposter, Hot Potato, Who’s Most Likely To, Mafia with 4 and team games two against two.
+
+## In Greek
+
+- [Παιχνίδια παρέας: κανόνες και κάρτες](https://kmeletiou.me/apps/game-night/paixnidia-pareas)
+- [Αποκριάτικα παιχνίδια](https://kmeletiou.me/apps/game-night/apokriatika-paixnidia): Παιχνίδια για αποκριάτικο πάρτι, την Τσικνοπέμπτη και την Καθαρά Δευτέρα: Ποιος είμαι;, Παντομίμα, Παλέρμο και άλλα, με αποκριάτικες κάρτες για εκτύπωση.
+- [Παιχνίδια παρέας στο κινητό](https://kmeletiou.me/apps/game-night/paixnidia-pareas-sto-kinito): Παλέρμο, Impostor, Θάρρος ή Αλήθεια, Παντομίμα και άλλα 8 παιχνίδια παρέας σε μία εφαρμογή για iPhone, στα ελληνικά. Δωρεάν, χωρίς διαφημίσεις.
+- [Παιχνίδια για την Πρωτοχρονιά](https://kmeletiou.me/apps/game-night/paixnidia-protoxronias): Παιχνίδια για την παραμονή της Πρωτοχρονιάς: Ποιος είμαι;, Παντομίμα, Θάρρος ή Αλήθεια και Ποιος είναι πιο πιθανό, με πρωτοχρονιάτικες κάρτες για εκτύπωση.
+- [Παιχνίδια για δύο](https://kmeletiou.me/apps/game-night/paixnidia-gia-dyo): Παιχνίδια για δύο: Θάρρος ή Αλήθεια για ζευγάρια, Ποιος είμαι;, Ζωγράφισέ το!, Πες το αλλιώς! και Παντομίμα, με κανόνες και κάρτες για εκτύπωση.
+- [Παιχνίδια για 3–4 άτομα](https://kmeletiou.me/apps/game-night/paixnidia-gia-ligous): Παιχνίδια για 3–4 άτομα: Παρείσακτος (Impostor), Καυτή πατάτα, Ποιος είναι πιο πιθανό, Παλέρμο με 4 και ομαδικά δύο εναντίον δύο.
