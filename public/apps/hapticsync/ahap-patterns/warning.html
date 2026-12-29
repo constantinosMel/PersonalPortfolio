@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iOS warning haptic: AHAP file and SwiftUI example</title>
+    <meta name="description" content="A warning haptic for iPhone: one strong tap, then a softer one 0.15 s later. AHAP file, exact values and a SwiftUI confirmation dialog example.">
+    <link rel="canonical" href="https://kmeletiou.me/apps/hapticsync/ahap-patterns/warning">
+    <meta property="og:title" content="iOS warning haptic: AHAP file and SwiftUI example">
+    <meta property="og:description" content="A warning haptic for iPhone: one strong tap, then a softer one 0.15 s later. AHAP file, exact values and a SwiftUI confirmation dialog example.">
+    <meta property="og:url" content="https://kmeletiou.me/apps/hapticsync/ahap-patterns/warning">
+    <meta property="og:image" content="https://kmeletiou.me/assets/images/apps/hapticsync.png">
+    <link rel="icon" type="image/png" href="/assets/images/apps/favIcon.png">
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="stylesheet" href="/styles/app-pages.css">
+    <link rel="stylesheet" href="/styles/haptic-timeline.css">
+    <link rel="stylesheet" href="/apps/hapticsync/patterns.css?v=2">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"HapticSync","item":"https://kmeletiou.me/apps/hapticsync"},{"@type":"ListItem","position":2,"name":"Free AHAP patterns","item":"https://kmeletiou.me/apps/hapticsync/ahap-patterns/"},{"@type":"ListItem","position":3,"name":"Warning haptic for iOS","item":"https://kmeletiou.me/apps/hapticsync/ahap-patterns/warning"}]}</script>
+</head>
+<body>
+    <header class="app-header">
+        <nav class="app-header-content">
+            <a class="home" href="/apps/hapticsync"><img src="/assets/images/apps/hapticsync.png" alt="">HapticSync</a>
+            <a href="/apps/hapticsync/support">Support</a>
+            <a href="/apps/hapticsync/privacy">Privacy</a>
+            <a href="/apps/hapticsync/terms">Terms</a>
+        </nav>
+    </header>
+
+    <main class="app-page pattern-page">
+        <svg class="timeline-colors" aria-hidden="true"><defs><linearGradient id="hold-fill" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="16" y2="128"><stop offset="0" stop-color="#4a8df0" stop-opacity="0.5"></stop><stop offset="1" stop-color="#4a8df0" stop-opacity="0.12"></stop></linearGradient><linearGradient id="tap-stem" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="16" y2="128"><stop offset="0" stop-color="#0fb5ae" stop-opacity="1"></stop><stop offset="1" stop-color="#0fb5ae" stop-opacity="0.45"></stop></linearGradient><radialGradient id="tap-glow"><stop offset="0" stop-color="#0fb5ae" stop-opacity="0.38"></stop><stop offset="1" stop-color="#0fb5ae" stop-opacity="0"></stop></radialGradient></defs><defs><linearGradient id="small-hold-fill" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="18" y2="80"><stop offset="0" stop-color="#4a8df0" stop-opacity="0.5"></stop><stop offset="1" stop-color="#4a8df0" stop-opacity="0.12"></stop></linearGradient><linearGradient id="small-tap-stem" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="18" y2="80"><stop offset="0" stop-color="#0fb5ae" stop-opacity="1"></stop><stop offset="1" stop-color="#0fb5ae" stop-opacity="0.45"></stop></linearGradient><radialGradient id="small-tap-glow"><stop offset="0" stop-color="#0fb5ae" stop-opacity="0.38"></stop><stop offset="1" stop-color="#0fb5ae" stop-opacity="0"></stop></radialGradient></defs></svg>
+        <nav class="pattern-crumbs" aria-label="Breadcrumb"><a href="/apps/hapticsync">HapticSync</a> › <a href="/apps/hapticsync/ahap-patterns/">Free AHAP patterns</a></nav>
+        <h1>Warning haptic for iOS</h1>
+        <p class="pattern-intro">A full-strength tap, then a softer one at 60% after 0.15 seconds. Both have 60% sharpness. It starts hard and backs off, which is the opposite of <a href="/apps/hapticsync/ahap-patterns/success">Success</a>.</p>
+
+        <div class="pattern-example" id="warning">
+            <figure class="haptic-timeline" aria-label="Timeline of Warning: 2 taps, 0.2 s. The exact values are in the table.">
+                <div class="timeline-key" aria-hidden="true"><span class="key-tap">2 taps</span><span class="timeline-length">0.2 s</span></div>
+                <svg class="timeline-static" viewBox="0 0 340 156" aria-hidden="true"><line class="grid" x1="52" x2="326" y1="16.5" y2="16.5"></line><text x="44" y="20.5" text-anchor="end">100%</text><line class="grid" x1="52" x2="326" y1="72.5" y2="72.5"></line><text x="44" y="76.5" text-anchor="end">50%</text><line class="axis" x1="52" x2="326" y1="128.5" y2="128.5"></line><text x="44" y="132.5" text-anchor="end">0%</text><line class="axis" x1="62.5" x2="62.5" y1="128" y2="133"></line><text class="time" x="62.5" y="148" text-anchor="middle">0 s</text><line class="axis" x1="127.5" x2="127.5" y1="128" y2="133"></line><text class="time" x="127.5" y="148" text-anchor="middle">0.05 s</text><line class="axis" x1="191.5" x2="191.5" y1="128" y2="133"></line><text class="time" x="191.5" y="148" text-anchor="middle">0.10 s</text><line class="axis" x1="256.5" x2="256.5" y1="128" y2="133"></line><text class="time" x="256.5" y="148" text-anchor="middle">0.15 s</text><line class="axis" x1="320.5" x2="320.5" y1="128" y2="133"></line><text class="time" x="320.5" y="148" text-anchor="middle">0.20 s</text><line class="tap" stroke="url(#tap-stem)" x1="62" x2="62" y1="128" y2="16" stroke-width="2.5"></line><circle class="tap-head" cx="62" cy="16" r="5" stroke-width="2"></circle><line class="tap" stroke="url(#tap-stem)" x1="255.5" x2="255.5" y1="128" y2="60.8" stroke-width="2.5"></line><circle class="tap-head" cx="255.5" cy="60.8" r="5" stroke-width="2"></circle></svg>
+            </figure>
+            <div class="pattern-buttons">
+                <a class="cta-primary" href="https://kmeletiou.me/hs?h=AQdXYXJuaW5nyAECAADIeACWAXh4" aria-label="Feel it: Warning">Feel it</a>
+                <a class="cta-secondary" href="/apps/hapticsync/ahap-patterns/warning.ahap" download="warning.ahap" aria-label="Get .ahap: Warning">Get .ahap</a>
+            </div>
+            <div class="pattern-scan on-computer">
+                <img src="/apps/hapticsync/ahap-patterns/warning-qr.svg" width="112" height="112" loading="lazy" alt="QR code that opens Warning on an iPhone">
+                <span>On a computer? Scan this with your iPhone's camera to feel Warning.</span>
+            </div>
+            <div class="pattern-table" tabindex="0" role="region" aria-label="Values of Warning">
+                <table>
+                    <thead><tr><th scope="col">Starts</th><th scope="col">Event</th><th scope="col">Intensity</th><th scope="col">Sharpness</th></tr></thead>
+                    <tbody>
+                        <tr><td>0 s</td><td>Tap</td><td>100%</td><td>60%</td></tr>
+                        <tr><td>0.15 s</td><td>Tap</td><td>60%</td><td>60%</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <p class="pattern-hint">Feel it opens a page for the haptic. On your iPhone, use Safari: open the App Clip card if it appears, or tap Open in the HapticSync banner at the top. Then tap Feel It.</p>
+        <p class="pattern-app">Get HapticSync to play, change and export haptics like this one.</p>
+        <a href="https://apps.apple.com/app/hapticsync-vibration-studio/id6743813963"><img class="app-store-badge" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" width="156" alt="Download on the App Store"></a>
+
+        <div class="patterns-text">
+            <h2>When to use it</h2>
+            <p>Play it just before something people may regret: deleting a project, leaving with unsaved changes or spending the last of their credits. At that point nothing has gone wrong yet. If it already has, use <a href="/apps/hapticsync/ahap-patterns/error">Error</a>.</p>
+<p>Don't attach it to every alert. Apple's <a href="https://developer.apple.com/design/human-interface-guidelines/playing-haptics">haptics guidelines</a> point out that a haptic people like now and then gets tiresome when it plays often, and a warning that plays all the time stops being one.</p>
+        </div>
+
+        <div class="patterns-text">
+            <h2>Swift code</h2>
+            <p>Play it when the question appears, so it draws attention to the text. This one asks before deleting:</p>
+            <pre class="pattern-code" tabindex="0" role="region" aria-label="Swift code"><code>import SwiftUI
+
+struct DeleteButton: View {
+    let delete: () -&gt; Void
+    @State private var isAsking = false
+
+    var body: some View {
+        Button(&quot;Delete project&quot;, role: .destructive) { isAsking = true }
+            .confirmationDialog(&quot;Delete this project?&quot;,
+                                isPresented: $isAsking,
+                                titleVisibility: .visible) {
+                Button(&quot;Delete&quot;, role: .destructive, action: delete)
+            } message: {
+                Text(&quot;You can't undo this.&quot;)
+            }
+            .onChange(of: isAsking) { _, isAsking in
+                if isAsking { HapticPlayer.shared.play(&quot;warning&quot;) }
+            }
+    }
+}</code></pre>
+            <p>To play the file as it is, add it to your app target and call:</p>
+            <pre class="pattern-code" tabindex="0" role="region" aria-label="Swift call for the file"><code>HapticPlayer.shared.play(&quot;warning&quot;)</code></pre>
+            <details class="pattern-details">
+                <summary>The HapticPlayer class</summary>
+                <pre class="pattern-code" tabindex="0" role="region" aria-label="HapticPlayer class"><code>import CoreHaptics
+
+@MainActor
+final class HapticPlayer {
+    static let shared = HapticPlayer()
+
+    // Keep the engine: if it's released, the haptic stops.
+    private var engine: CHHapticEngine?
+
+    /// Plays an .ahap file from the app bundle.
+    func play(_ name: String) {
+        guard let url = Bundle.main.url(forResource: name,
+                                        withExtension: &quot;ahap&quot;) else {
+            print(&quot;\(name).ahap isn't in the app bundle&quot;)
+            return
+        }
+        run { try $0.playPattern(from: url) }
+    }
+
+    /// Plays a pattern made in code.
+    func play(_ pattern: CHHapticPattern) {
+        run { engine in
+            let player = try engine.makePlayer(with: pattern)
+            try player.start(atTime: CHHapticTimeImmediate)
+        }
+    }
+
+    private func run(_ play: (CHHapticEngine) throws -&gt; Void) {
+        // iPad, Mac and the Simulator can't play haptics.
+        let hardware = CHHapticEngine.capabilitiesForHardware()
+        guard hardware.supportsHaptics else { return }
+        do {
+            let engine = try self.engine ?? CHHapticEngine()
+            self.engine = engine
+            engine.playsHapticsOnly = true
+            engine.isAutoShutdownEnabled = true
+            try engine.start() // also restarts it after a reset or shutdown
+            try play(engine)
+        } catch {
+            engine = nil // start fresh next time
+            print(&quot;Couldn't play the haptic: \(error.localizedDescription)&quot;)
+        }
+    }
+}</code></pre>
+            </details>
+        </div>
+
+        <div class="patterns-text">
+            <h2>Make it yours</h2>
+            <ul>
+                <li>For a calmer notice, lower the first tap from 100% to 80% and keep the second at 60%.</li>
+                <li>For more urgency, repeat the pair once after a pause of about half a second.</li>
+                <li>Keep it to two taps. Three falling taps is what Error uses, and the two should be easy to tell apart.</li>
+            </ul>
+            <p>You can edit the .ahap file as text, or open the haptic in HapticSync and move it around on a timeline while you feel the changes. Creating and editing are free, and so are your first 3 exports.</p>
+            <a href="https://apps.apple.com/app/hapticsync-vibration-studio/id6743813963"><img class="app-store-badge" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" width="156" alt="Download on the App Store"></a>
+        </div>
+
+        <div class="patterns-text">
+            <h2>Related haptics</h2>
+            <div class="pattern-related">
+                <a href="/apps/hapticsync/ahap-patterns/error"><svg class="timeline-small" viewBox="0 0 260 104" aria-hidden="true"><line class="grid" x1="12" x2="248" y1="18.5" y2="18.5"></line><line class="grid" x1="12" x2="248" y1="49.5" y2="49.5"></line><line class="axis" x1="12" x2="248" y1="80.5" y2="80.5"></line><line class="axis" x1="20.5" x2="20.5" y1="80" y2="85"></line><text class="time" x="20.5" y="96" text-anchor="middle">0 s</text><line class="axis" x1="109.5" x2="109.5" y1="80" y2="85"></line><text class="time" x="109.5" y="96" text-anchor="middle">0.1 s</text><line class="axis" x1="198.5" x2="198.5" y1="80" y2="85"></line><text class="time" x="198.5" y="96" text-anchor="middle">0.2 s</text><line class="tap" stroke="url(#small-tap-stem)" x1="20" x2="20" y1="80" y2="18" stroke-width="2.5"></line><circle class="tap-head" cx="20" cy="18" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="108.8" x2="108.8" y1="80" y2="24.2" stroke-width="2.5"></line><circle class="tap-head" cx="108.8" cy="24.2" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="197.6" x2="197.6" y1="80" y2="30.4" stroke-width="2.5"></line><circle class="tap-head" cx="197.6" cy="30.4" r="4" stroke-width="2"></circle></svg><span>Error haptic with a matching shake animation</span></a>
+                <a href="/apps/hapticsync/ahap-patterns/success"><svg class="timeline-small" viewBox="0 0 260 104" aria-hidden="true"><line class="grid" x1="12" x2="248" y1="18.5" y2="18.5"></line><line class="grid" x1="12" x2="248" y1="49.5" y2="49.5"></line><line class="axis" x1="12" x2="248" y1="80.5" y2="80.5"></line><line class="axis" x1="20.5" x2="20.5" y1="80" y2="85"></line><text class="time" x="20.5" y="96" text-anchor="middle">0 s</text><line class="axis" x1="85.5" x2="85.5" y1="80" y2="85"></line><text class="time" x="85.5" y="96" text-anchor="middle">0.05 s</text><line class="axis" x1="151.5" x2="151.5" y1="80" y2="85"></line><text class="time" x="151.5" y="96" text-anchor="middle">0.10 s</text><line class="axis" x1="216.5" x2="216.5" y1="80" y2="85"></line><text class="time" x="216.5" y="96" text-anchor="middle">0.15 s</text><line class="tap" stroke="url(#small-tap-stem)" x1="20" x2="20" y1="80" y2="36.6" stroke-width="2.5"></line><circle class="tap-head" cx="20" cy="36.6" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="176.71" x2="176.71" y1="80" y2="18" stroke-width="2.5"></line><circle class="tap-head" cx="176.71" cy="18" r="4" stroke-width="2"></circle></svg><span>Success haptic timing and SwiftUI code</span></a>
+                <a href="/apps/hapticsync/ahap-patterns/phone-vibrate"><svg class="timeline-small" viewBox="0 0 260 104" aria-hidden="true"><line class="grid" x1="12" x2="248" y1="18.5" y2="18.5"></line><line class="grid" x1="12" x2="248" y1="49.5" y2="49.5"></line><line class="axis" x1="12" x2="248" y1="80.5" y2="80.5"></line><line class="axis" x1="20.5" x2="20.5" y1="80" y2="85"></line><text class="time" x="20.5" y="96" text-anchor="middle">0 s</text><line class="axis" x1="76.5" x2="76.5" y1="80" y2="85"></line><text class="time" x="76.5" y="96" text-anchor="middle">0.5 s</text><line class="axis" x1="131.5" x2="131.5" y1="80" y2="85"></line><text class="time" x="131.5" y="96" text-anchor="middle">1.0 s</text><line class="axis" x1="187.5" x2="187.5" y1="80" y2="85"></line><text class="time" x="187.5" y="96" text-anchor="middle">1.5 s</text><line class="axis" x1="242.5" x2="242.5" y1="80" y2="85"></line><text class="time" x="242.5" y="96" text-anchor="middle">2.0 s</text><path class="hold" fill="url(#small-hold-fill)" d="M20.00,80L20.00,18.00L64.40,18.00L64.40,80Z"></path><path class="hold-line" d="M20.00,80L20.00,18.00L64.40,18.00L64.40,80"></path><path class="hold" fill="url(#small-hold-fill)" d="M108.80,80L108.80,18.00L153.20,18.00L153.20,80Z"></path><path class="hold-line" d="M108.80,80L108.80,18.00L153.20,18.00L153.20,80"></path><path class="hold" fill="url(#small-hold-fill)" d="M197.60,80L197.60,18.00L242.00,18.00L242.00,80Z"></path><path class="hold-line" d="M197.60,80L197.60,18.00L242.00,18.00L242.00,80"></path></svg><span>Classic Vibrate haptic that loops</span></a>
+            </div>
+            <p class="patterns-more"><a class="cta-secondary" href="/apps/hapticsync/ahap-patterns/">Browse all 25 free haptics</a></p>
+        </div>
+    </main>
+
+    <footer class="app-footer">
+        <span>© 2026 Konstantinos Meletiou</span>
+        <a href="/apps/hapticsync/support">Support</a>
+        <a href="/apps/hapticsync/privacy">Privacy Policy</a>
+        <a href="/apps/hapticsync/terms">Terms of Use</a>
+        <a href="/">kmeletiou.me</a>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,397 @@
+/* Haptic pattern cards on the HapticSync pages. Builds on main.css and app-pages.css. */
+
+.patterns-head {
+    margin-bottom: 1.25rem;
+}
+
+.patterns-head h2,
+.patterns-text h2,
+.pattern-section h2 {
+    color: var(--text-color);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.patterns-head p,
+.patterns-text p,
+.patterns-text li {
+    color: var(--text-secondary);
+}
+
+.patterns-head p + p {
+    margin-top: 0.75rem;
+}
+
+.patterns-text {
+    margin-top: 3rem;
+}
+
+.patterns-text p {
+    margin-bottom: 1rem;
+}
+
+.patterns-text ul {
+    padding-left: 1.25rem;
+}
+
+.patterns-text li {
+    margin-bottom: 0.5rem;
+}
+
+.patterns-text a,
+.patterns-head a {
+    color: #a5b4fc;
+}
+
+/* Cards */
+.pattern-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.pattern-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--surface-color);
+    border-radius: var(--border-radius);
+    padding: 1.25rem;
+    scroll-margin-top: 6rem;
+}
+
+.pattern-card h3 {
+    font-size: 1.1rem;
+    margin: 1rem 0 0.35rem;
+}
+
+.pattern-card p {
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.pattern-card .pattern-meta {
+    margin-top: 0.35rem;
+    font-size: 0.85rem;
+}
+
+.pattern-card .pattern-more {
+    margin-top: 0.6rem;
+    font-size: 0.9rem;
+}
+
+.pattern-more a {
+    color: #7dd3fc;
+}
+
+.pattern-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: auto;
+    padding-top: 1rem;
+}
+
+.pattern-buttons a {
+    padding: 0.7rem 1.1rem;
+}
+
+.pattern-buttons a:focus-visible,
+.patterns-more a:focus-visible,
+.pattern-chips button:focus-visible,
+.pattern-search:focus-visible,
+.pattern-qr-dialog button:focus-visible,
+.pattern-details summary:focus-visible {
+    outline: 2px solid #a5b4fc;
+    outline-offset: 3px;
+}
+
+.patterns-more {
+    margin: 1.5rem 0 3rem;
+}
+
+.patterns-more a {
+    display: inline-block;
+}
+
+/* Catalog */
+.pattern-section {
+    margin-top: 2.5rem;
+    scroll-margin-top: 5rem;
+}
+
+.pattern-section h2 {
+    margin-bottom: 1rem;
+}
+
+.pattern-filter {
+    margin-top: 1.5rem;
+}
+
+.pattern-search {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: var(--border-radius);
+    background: var(--surface-color);
+    color: var(--text-color);
+    font: inherit;
+}
+
+.pattern-search::placeholder {
+    color: var(--text-secondary);
+}
+
+.pattern-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+}
+
+.pattern-chips button {
+    min-height: 44px;
+    padding: 0 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text-color);
+    font: inherit;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.pattern-chips button[aria-pressed="true"] {
+    background: var(--text-color);
+    color: var(--background-color);
+}
+
+.pattern-count {
+    margin-top: 0.75rem;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.pattern-filter[hidden],
+.pattern-section[hidden],
+.pattern-card[hidden] {
+    display: none;
+}
+
+.pattern-qr-dialog {
+    margin: auto;
+    padding: 1.5rem;
+    width: min(320px, calc(100vw - 2rem));
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: var(--border-radius);
+    background: var(--surface-color);
+    color: var(--text-color);
+    text-align: center;
+}
+
+.pattern-qr-dialog::backdrop {
+    background: rgba(0, 0, 0, 0.7);
+}
+
+.pattern-qr-dialog h2 {
+    color: var(--text-color);
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.pattern-qr-dialog img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.pattern-qr-dialog p {
+    margin: 0.9rem 0;
+    color: var(--text-secondary);
+}
+
+.pattern-qr-dialog button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.pattern-code {
+    margin-bottom: 1rem;
+    overflow-x: auto;
+    padding: 1.25rem;
+    border-radius: var(--border-radius);
+    background: var(--surface-color);
+    color: #d1d1d6;
+    font: 0.85rem/1.55 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    overflow-wrap: normal;
+    tab-size: 4;
+}
+
+/* Topic pages */
+.pattern-page h1 {
+    font-size: clamp(1.9rem, 5vw, 2.6rem);
+    line-height: 1.15;
+}
+
+.pattern-crumbs {
+    margin-bottom: 1rem;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.pattern-crumbs a,
+.pattern-page p a,
+.pattern-page li a {
+    color: #7dd3fc;
+}
+
+.pattern-page .patterns-more a {
+    color: var(--text-color);
+}
+
+.pattern-page .pattern-intro,
+.pattern-page .patterns-text p,
+.pattern-page .patterns-text li {
+    color: #d1d1d6;
+}
+
+.pattern-page .pattern-intro {
+    margin: 1rem 0 0;
+    font-size: 1.1rem;
+}
+
+.pattern-page .patterns-text code {
+    overflow-wrap: anywhere;
+}
+
+.pattern-page .pattern-code code {
+    overflow-wrap: normal;
+}
+
+.pattern-example {
+    margin-top: 2rem;
+    scroll-margin-top: 5rem;
+}
+
+.pattern-example h2 {
+    color: var(--text-color);
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.pattern-example .haptic-timeline {
+    margin: 1rem 0 0;
+}
+
+.pattern-hint {
+    margin-top: 1.25rem;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.pattern-app {
+    margin: 1.5rem 0 0.75rem;
+    color: #d1d1d6;
+}
+
+.pattern-page .app-store-badge {
+    width: 180px;
+    height: auto;
+    margin: 0;
+}
+
+.pattern-scan {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1.25rem;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.pattern-scan img {
+    border-radius: 8px;
+}
+
+.pattern-table {
+    max-width: 440px;
+    margin-top: 1.25rem;
+    overflow-x: auto;
+}
+
+.pattern-table table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #d1d1d6;
+    font-size: 0.875rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.pattern-table th,
+.pattern-table td {
+    padding: 0.5rem 0.75rem 0.5rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: left;
+    vertical-align: top;
+}
+
+.pattern-table td:not(:nth-last-child(3)) {
+    white-space: nowrap;
+}
+
+.pattern-table th {
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.pattern-details {
+    margin-top: 1.25rem;
+}
+
+.pattern-details summary {
+    padding: 0.65rem 0;
+    color: #7dd3fc;
+    cursor: pointer;
+}
+
+.pattern-related {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.pattern-related a {
+    color: #7dd3fc;
+    font-size: 0.95rem;
+}
+
+.pattern-related span {
+    display: block;
+    margin-top: 0.6rem;
+}
+
+/* QR codes are for scanning from a computer's screen */
+@media (max-width: 640px), (hover: none) {
+    .pattern-buttons .pattern-qr,
+    .on-computer {
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .pattern-related {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .pattern-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pattern-buttons a,
+    .patterns-more a {
+        transition: none;
+    }
+}

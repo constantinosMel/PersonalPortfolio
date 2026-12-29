@@ -1,0 +1,26 @@
+{
+  "Metadata" : {
+    "Created" : "2026-12-29T11:00:00Z",
+    "Description" : "Custom haptic pattern created with HapticSync",
+    "Project" : "HapticSync"
+  },
+  "Pattern" : [
+    {
+      "Event" : {
+        "EventParameters" : [
+          {
+            "ParameterID" : "HapticIntensity",
+            "ParameterValue" : 0.40000000596046448
+          },
+          {
+            "ParameterID" : "HapticSharpness",
+            "ParameterValue" : 0.5
+          }
+        ],
+        "EventType" : "HapticTransient",
+        "Time" : 0
+      }
+    }
+  ],
+  "Version" : 1
+}

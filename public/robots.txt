@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://kmeletiou.me/apps/game-night/sitemap.xml
+Sitemap: https://kmeletiou.me/hapticsync-sitemap.xml

@@ -15,9 +15,20 @@
     <link rel="icon" type="image/png" href="/assets/images/apps/favIcon.png">
     <link rel="stylesheet" href="/styles/main.css">
     <link rel="stylesheet" href="/styles/app-pages.css">
+    <link rel="stylesheet" href="/styles/haptic-timeline.css">
     <style>
-        #pattern { display: block; width: 100%; max-width: 420px; height: 110px; margin: 1.5rem auto; border-radius: 12px; background: rgba(127, 127, 127, .12); }
-        #open { display: inline-block; margin: 0 0 1.25rem; padding: .8rem 1.6rem; border-radius: 12px; background: #e0533d; color: #fff; font-weight: 600; text-decoration: none; }
+        .for-screen-readers { position: absolute; width: 1px; height: 1px; margin: 0; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+        .app-hero .app-icon { display: block; margin-left: auto; margin-right: auto; }
+        .app-hero .app-store-badge { width: 220px; max-width: 100%; }
+        .app-hero #sound { display: block; width: 100%; max-width: 440px; margin: 0 auto 1.5rem; }
+        /* The sides match the first and last moment in js/haptic-timeline.js (LAYOUTS.full) */
+        .timeline-stage { position: relative; }
+        .timeline-stage.playable { cursor: pointer; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+        .haptic-timeline .timeline-waveform { width: calc(100% - 82px); height: 56px; margin: .25rem 0 .5rem 62px; overflow: hidden; }
+        .timeline-waveform path { fill: #4a8df0; opacity: .75; }
+        .timeline-track { position: absolute; top: 8px; bottom: 0; left: 62px; right: 20px; pointer-events: none; }
+        .timeline-track div { position: absolute; top: 0; bottom: 0; left: 0; width: 2px; margin-left: -1px; border-radius: 1px; background: #ff5a52; }
+        .app-hero #how { margin: 1.25rem auto 0; font-size: 1rem; }
         [hidden] { display: none !important; }
     </style>
 </head>
@@ -27,9 +38,19 @@
             <img class="app-icon" src="/assets/images/apps/hapticsync.png" alt="HapticSync app icon">
             <h1 id="name">Shared Haptic</h1>
             <p id="about">Open it on your iPhone to feel it.</p>
-            <svg id="pattern" viewBox="0 0 420 110" preserveAspectRatio="none" role="img" aria-label="The haptic's timeline" hidden></svg>
-            <p><a id="open" hidden>Open in HapticSync</a></p>
+            <figure id="pattern" class="haptic-timeline" aria-label="The haptic's timeline" hidden>
+                <div class="timeline-key"></div>
+                <div class="timeline-stage">
+                    <svg aria-hidden="true"></svg>
+                    <svg class="timeline-waveform" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true" hidden><path/></svg>
+                    <div class="timeline-track" aria-hidden="true" hidden><div></div></div>
+                </div>
+                <p class="timeline-note" hidden>Dashed ramps are estimates.</p>
+                <ol class="for-screen-readers"></ol>
+            </figure>
+            <audio id="sound" controls preload="none" aria-label="The haptic's sound" hidden></audio>
             <a href="https://apps.apple.com/app/hapticsync-vibration-studio/id6743813963"><img class="app-store-badge" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store"></a>
+            <p id="how">On your iPhone, open this page in Safari and tap Open in the HapticSync banner at the top. You don't need to install the app.</p>
         </div>
     </main>
 
@@ -41,31 +62,69 @@
     </footer>
 
     <script type="module">
-        import { readHaptic } from '/js/haptic-link.js';
+        import { readHaptic } from '/js/haptic-link.js?v=2';
+        import { measure, showTimeline } from '/js/haptic-timeline.js?v=2';
+        import { readCommunityHaptic } from '/js/community-haptic.js?v=2';
+        import { drawWaveform, followSound, soundLength } from '/js/haptic-player.js?v=2';
         const $ = id => document.getElementById(id);
-        const text = new URLSearchParams(location.search).get('h');
-        try {
-            const haptic = await readHaptic(text);
-            if (haptic.name) $('name').textContent = haptic.name;
-            const svg = $('pattern');
-            for (const e of haptic.events) {
-                const bar = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
-                const height = Math.max(2, e.intensity * 98);
-                bar.setAttribute('x', 6 + e.time / haptic.duration * 408);
-                bar.setAttribute('y', 104 - height);
-                bar.setAttribute('width', Math.max(2, e.duration / haptic.duration * 408));
-                bar.setAttribute('height', height);
-                bar.setAttribute('fill', e.continuous ? 'rgba(52, 168, 83, .6)' : '#3b82f6');
-                svg.append(bar);
+        const query = new URLSearchParams(location.search);
+        const text = query.get('h');
+        if (query.has('c') && !text) await showCommunityHaptic(query.get('c'));
+        else await showSharedHaptic();
+
+        // A haptic from the community, with its sound
+        async function showCommunityHaptic(id) {
+            document.title = 'A community haptic – HapticSync';
+            try {
+                const haptic = await readCommunityHaptic(id);
+                if (!haptic) {
+                    $('about').textContent = 'This haptic isn\'t available any more.';
+                    $('how').hidden = true;
+                    return;
+                }
+                $('name').textContent = haptic.name;
+                $('about').textContent = `Made by ${haptic.author}. Open it on your iPhone to feel it.`;
+                const blank = $('pattern').cloneNode(true);
+                showTimeline($('pattern'), haptic);
+                if (haptic.audio) await showSound(haptic, blank);
+            } catch {
+                $('about').textContent = 'Couldn\'t load this haptic. Check your connection and reload the page.';
             }
-            svg.removeAttribute('hidden');
-        } catch (error) {
-            // An old browser can't unpack the link, but the app still can
-            if (error.message === 'damaged') $('about').textContent = 'This link is incomplete or damaged. Ask for it again.';
         }
-        if (text && $('about').textContent.startsWith('Open') && /iPhone|iPad|Macintosh/.test(navigator.userAgent)) {
-            $('open').href = 'hapticsync://share?h=' + encodeURIComponent(text);
-            $('open').hidden = false;
+
+        // The haptic and its sound on one time scale, as in the app
+        async function showSound(haptic, blank) {
+            const sound = $('sound');
+            sound.preload = 'metadata';
+            sound.src = haptic.audio;
+            sound.hidden = false;
+            const length = await soundLength(sound);
+            if (measure(haptic).single) return; // drawn in the middle, without a time scale
+            if (length > measure(haptic).end) {
+                // The sound is longer than the haptic: draw it again on the sound's scale
+                haptic.duration = length;
+                $('pattern').replaceWith(blank);
+                showTimeline(blank, haptic);
+            }
+            const stage = $('pattern').querySelector('.timeline-stage'), { end } = measure(haptic);
+            followSound(stage, sound, end);
+            drawWaveform(stage, haptic.audioData, end).catch(() => {}); // the line works without it
+        }
+
+        async function showSharedHaptic() {
+            try {
+                const haptic = await readHaptic(text);
+                if (haptic.name) $('name').textContent = haptic.name;
+                showTimeline($('pattern'), haptic);
+            } catch (error) {
+                // An old browser can't unpack the link, and a newer link needs a newer app: neither is damaged
+                let canUnpack = true;
+                try { new DecompressionStream('deflate-raw'); } catch { canUnpack = false; }
+                if (error.message === 'damaged' || (canUnpack && error.message !== 'newer version')) {
+                    $('about').textContent = 'This link is incomplete or damaged. Ask for it again.';
+                    $('how').hidden = true;
+                }
+            }
         }
     </script>
 </body>

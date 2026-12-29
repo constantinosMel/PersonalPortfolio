@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thunder haptic for iOS: AHAP file and Core Haptics code</title>
+    <meta name="description" content="A sharp crack and a two second rolling rumble for iPhone as an AHAP file, with a Swift version that changes from overhead to distant thunder.">
+    <link rel="canonical" href="https://kmeletiou.me/apps/hapticsync/ahap-patterns/thunder">
+    <meta property="og:title" content="Thunder haptic for iOS: AHAP file and Core Haptics code">
+    <meta property="og:description" content="A sharp crack and a two second rolling rumble for iPhone as an AHAP file, with a Swift version that changes from overhead to distant thunder.">
+    <meta property="og:url" content="https://kmeletiou.me/apps/hapticsync/ahap-patterns/thunder">
+    <meta property="og:image" content="https://kmeletiou.me/assets/images/apps/hapticsync.png">
+    <link rel="icon" type="image/png" href="/assets/images/apps/favIcon.png">
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="stylesheet" href="/styles/app-pages.css">
+    <link rel="stylesheet" href="/styles/haptic-timeline.css">
+    <link rel="stylesheet" href="/apps/hapticsync/patterns.css?v=2">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"HapticSync","item":"https://kmeletiou.me/apps/hapticsync"},{"@type":"ListItem","position":2,"name":"Free AHAP patterns","item":"https://kmeletiou.me/apps/hapticsync/ahap-patterns/"},{"@type":"ListItem","position":3,"name":"Thunder haptic: a crack and a long rumble","item":"https://kmeletiou.me/apps/hapticsync/ahap-patterns/thunder"}]}</script>
+</head>
+<body>
+    <header class="app-header">
+        <nav class="app-header-content">
+            <a class="home" href="/apps/hapticsync"><img src="/assets/images/apps/hapticsync.png" alt="">HapticSync</a>
+            <a href="/apps/hapticsync/support">Support</a>
+            <a href="/apps/hapticsync/privacy">Privacy</a>
+            <a href="/apps/hapticsync/terms">Terms</a>
+        </nav>
+    </header>
+
+    <main class="app-page pattern-page">
+        <svg class="timeline-colors" aria-hidden="true"><defs><linearGradient id="hold-fill" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="16" y2="128"><stop offset="0" stop-color="#4a8df0" stop-opacity="0.5"></stop><stop offset="1" stop-color="#4a8df0" stop-opacity="0.12"></stop></linearGradient><linearGradient id="tap-stem" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="16" y2="128"><stop offset="0" stop-color="#0fb5ae" stop-opacity="1"></stop><stop offset="1" stop-color="#0fb5ae" stop-opacity="0.45"></stop></linearGradient><radialGradient id="tap-glow"><stop offset="0" stop-color="#0fb5ae" stop-opacity="0.38"></stop><stop offset="1" stop-color="#0fb5ae" stop-opacity="0"></stop></radialGradient></defs><defs><linearGradient id="small-hold-fill" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="18" y2="80"><stop offset="0" stop-color="#4a8df0" stop-opacity="0.5"></stop><stop offset="1" stop-color="#4a8df0" stop-opacity="0.12"></stop></linearGradient><linearGradient id="small-tap-stem" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="18" y2="80"><stop offset="0" stop-color="#0fb5ae" stop-opacity="1"></stop><stop offset="1" stop-color="#0fb5ae" stop-opacity="0.45"></stop></linearGradient><radialGradient id="small-tap-glow"><stop offset="0" stop-color="#0fb5ae" stop-opacity="0.38"></stop><stop offset="1" stop-color="#0fb5ae" stop-opacity="0"></stop></radialGradient></defs></svg>
+        <nav class="pattern-crumbs" aria-label="Breadcrumb"><a href="/apps/hapticsync">HapticSync</a> › <a href="/apps/hapticsync/ahap-patterns/">Free AHAP patterns</a></nav>
+        <h1>Thunder haptic: a crack and a long rumble</h1>
+        <p class="pattern-intro">A full-strength crack at zero, then a rumble that starts at 90% and fades over two seconds. A second, softer rumble swells and falls between 0.6 and 1.6 seconds, which gives the roll its uneven shape.</p>
+
+        <div class="pattern-example" id="thunder">
+            <figure class="haptic-timeline" aria-label="Timeline of Thunder: 1 tap, 2 continuous, 2.05 s. The exact values are in the table.">
+                <div class="timeline-key" aria-hidden="true"><span class="key-tap">1 tap</span><span class="key-hold">2 continuous</span><span class="timeline-length">2.05 s</span></div>
+                <svg class="timeline-static" viewBox="0 0 340 156" aria-hidden="true"><line class="grid" x1="52" x2="326" y1="16.5" y2="16.5"></line><text x="44" y="20.5" text-anchor="end">100%</text><line class="grid" x1="52" x2="326" y1="72.5" y2="72.5"></line><text x="44" y="76.5" text-anchor="end">50%</text><line class="axis" x1="52" x2="326" y1="128.5" y2="128.5"></line><text x="44" y="132.5" text-anchor="end">0%</text><line class="axis" x1="62.5" x2="62.5" y1="128" y2="133"></line><text class="time" x="62.5" y="148" text-anchor="middle">0 s</text><line class="axis" x1="125.5" x2="125.5" y1="128" y2="133"></line><text class="time" x="125.5" y="148" text-anchor="middle">0.5 s</text><line class="axis" x1="188.5" x2="188.5" y1="128" y2="133"></line><text class="time" x="188.5" y="148" text-anchor="middle">1.0 s</text><line class="axis" x1="251.5" x2="251.5" y1="128" y2="133"></line><text class="time" x="251.5" y="148" text-anchor="middle">1.5 s</text><line class="axis" x1="314.5" x2="314.5" y1="128" y2="133"></line><text class="time" x="314.5" y="148" text-anchor="middle">2.0 s</text><path class="hold" fill="url(#hold-fill)" d="M68.29,128L68.29,27.20L68.29,27.20L68.29,27.20L320.00,128.00L320.00,128Z"></path><path class="hold-line" d="M68.29,128L68.29,27.20L68.29,27.20L68.29,27.20L320.00,128.00L320.00,128"></path><path class="hold" fill="url(#hold-fill)" d="M137.51,128L137.51,128.00L200.44,72.00L200.44,72.00L263.37,128.00L263.37,128Z"></path><path class="hold-line" d="M137.51,128L137.51,128.00L200.44,72.00L200.44,72.00L263.37,128.00L263.37,128"></path><line class="tap" stroke="url(#tap-stem)" x1="62" x2="62" y1="128" y2="16" stroke-width="2.5"></line><circle class="tap-head" cx="62" cy="16" r="5" stroke-width="2"></circle></svg>
+            </figure>
+            <div class="pattern-buttons">
+                <a class="cta-primary" href="https://kmeletiou.me/hs?h=AQdUaHVuZGVyghADAADIeAkytArQDwDICaYEZADoB2Rk" aria-label="Feel it: Thunder">Feel it</a>
+                <a class="cta-secondary" href="/apps/hapticsync/ahap-patterns/thunder.ahap" download="thunder.ahap" aria-label="Get .ahap: Thunder">Get .ahap</a>
+            </div>
+            <div class="pattern-scan on-computer">
+                <img src="/apps/hapticsync/ahap-patterns/thunder-qr.svg" width="112" height="112" loading="lazy" alt="QR code that opens Thunder on an iPhone">
+                <span>On a computer? Scan this with your iPhone's camera to feel Thunder.</span>
+            </div>
+            <div class="pattern-table" tabindex="0" role="region" aria-label="Values of Thunder">
+                <table>
+                    <thead><tr><th scope="col">Starts</th><th scope="col">Event</th><th scope="col">Length</th><th scope="col">Intensity</th><th scope="col">Sharpness</th></tr></thead>
+                    <tbody>
+                        <tr><td>0 s</td><td>Tap</td><td>–</td><td>100%</td><td>60%</td></tr>
+                        <tr><td>0.05 s</td><td>Continuous</td><td>2 s, fades out for 2 s</td><td>90%</td><td>5%</td></tr>
+                        <tr><td>0.6 s</td><td>Continuous</td><td>1 s, fades in for 0.5 s, fades out for 0.5 s</td><td>50%</td><td>0%</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <p class="pattern-hint">Feel it opens a page for the haptic. On your iPhone, use Safari: open the App Clip card if it appears, or tap Open in the HapticSync banner at the top. Then tap Feel It.</p>
+        <p class="pattern-app">Get HapticSync to play, change and export haptics like this one.</p>
+        <a href="https://apps.apple.com/app/hapticsync-vibration-studio/id6743813963"><img class="app-store-badge" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" width="156" alt="Download on the App Store"></a>
+
+        <div class="patterns-text">
+            <h2>When to use it</h2>
+            <p>Use it with a lightning flash, a storm scene or a dramatic entrance. The crack has 60% sharpness and the rumbles have almost none, so you feel the strike first and the sky after it.</p>
+<p>Start the haptic with the sound of the thunder, not with the flash. Real thunder arrives about three seconds after the flash for every kilometer, so even a short delay makes a storm feel farther away.</p>
+        </div>
+
+        <div class="patterns-text">
+            <h2>Swift code</h2>
+            <p>Distant thunder has no crack and swells before it fades. This function moves between the two:</p>
+            <pre class="pattern-code" tabindex="0" role="region" aria-label="Swift code"><code>import CoreHaptics
+
+/// Near lightning cracks first. Far lightning only rumbles, and rolls in slowly.
+/// `distance`: 0 is overhead, 1 is on the horizon.
+func thunder(distance: Float) throws -&gt; CHHapticPattern {
+    let distance = min(max(distance, 0), 1)
+    var events = [
+        CHHapticEvent(eventType: .hapticContinuous, parameters: [
+            .init(parameterID: .hapticIntensity, value: 0.9 - 0.5 * distance),
+            .init(parameterID: .hapticSharpness, value: 0.05)
+        ], relativeTime: 0.05, duration: 2)
+    ]
+    if distance &lt; 0.5 {
+        events.append(CHHapticEvent(eventType: .hapticTransient, parameters: [
+            .init(parameterID: .hapticIntensity, value: 1 - distance),
+            .init(parameterID: .hapticSharpness, value: 0.6)
+        ], relativeTime: 0))
+    }
+    let peak = Double(distance) // seconds until the rumble is strongest
+    let roll = CHHapticParameterCurve(
+        parameterID: .hapticIntensityControl,
+        controlPoints: [.init(relativeTime: 0, value: distance &lt; 0.5 ? 1 : 0.2),
+                        .init(relativeTime: 0.05 + peak, value: 1),
+                        .init(relativeTime: 2.05, value: 0)],
+        relativeTime: 0)
+    return try CHHapticPattern(events: events, parameterCurves: [roll])
+}</code></pre>
+            <pre class="pattern-code" tabindex="0" role="region" aria-label="Swift example call"><code>if let haptic = try? thunder(distance: 0.8) {
+    HapticPlayer.shared.play(haptic)
+}</code></pre>
+            <p>To play the file as it is, add it to your app target and call:</p>
+            <pre class="pattern-code" tabindex="0" role="region" aria-label="Swift call for the file"><code>HapticPlayer.shared.play(&quot;thunder&quot;)</code></pre>
+            <details class="pattern-details">
+                <summary>The HapticPlayer class</summary>
+                <pre class="pattern-code" tabindex="0" role="region" aria-label="HapticPlayer class"><code>import CoreHaptics
+
+@MainActor
+final class HapticPlayer {
+    static let shared = HapticPlayer()
+
+    // Keep the engine: if it's released, the haptic stops.
+    private var engine: CHHapticEngine?
+
+    /// Plays an .ahap file from the app bundle.
+    func play(_ name: String) {
+        guard let url = Bundle.main.url(forResource: name,
+                                        withExtension: &quot;ahap&quot;) else {
+            print(&quot;\(name).ahap isn't in the app bundle&quot;)
+            return
+        }
+        run { try $0.playPattern(from: url) }
+    }
+
+    /// Plays a pattern made in code.
+    func play(_ pattern: CHHapticPattern) {
+        run { engine in
+            let player = try engine.makePlayer(with: pattern)
+            try player.start(atTime: CHHapticTimeImmediate)
+        }
+    }
+
+    private func run(_ play: (CHHapticEngine) throws -&gt; Void) {
+        // iPad, Mac and the Simulator can't play haptics.
+        let hardware = CHHapticEngine.capabilitiesForHardware()
+        guard hardware.supportsHaptics else { return }
+        do {
+            let engine = try self.engine ?? CHHapticEngine()
+            self.engine = engine
+            engine.playsHapticsOnly = true
+            engine.isAutoShutdownEnabled = true
+            try engine.start() // also restarts it after a reset or shutdown
+            try play(engine)
+        } catch {
+            engine = nil // start fresh next time
+            print(&quot;Couldn't play the haptic: \(error.localizedDescription)&quot;)
+        }
+    }
+}</code></pre>
+            </details>
+        </div>
+
+        <div class="patterns-text">
+            <h2>Make it yours</h2>
+            <ul>
+                <li>For a longer roll, add a third soft rumble after the second. Events may overlap.</li>
+                <li>A single continuous event can last up to 30 seconds, but the fade is the interesting part. Two or three seconds are usually enough.</li>
+                <li>Remove the crack if the lightning is far away or never shown.</li>
+            </ul>
+            <p>You can edit the .ahap file as text, or open the haptic in HapticSync and move it around on a timeline while you feel the changes. Creating and editing are free, and so are your first 3 exports.</p>
+            <a href="https://apps.apple.com/app/hapticsync-vibration-studio/id6743813963"><img class="app-store-badge" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" width="156" alt="Download on the App Store"></a>
+        </div>
+
+        <div class="patterns-text">
+            <h2>Related haptics</h2>
+            <div class="pattern-related">
+                <a href="/apps/hapticsync/ahap-patterns/rain"><svg class="timeline-small" viewBox="0 0 260 104" aria-hidden="true"><line class="grid" x1="12" x2="248" y1="18.5" y2="18.5"></line><line class="grid" x1="12" x2="248" y1="49.5" y2="49.5"></line><line class="axis" x1="12" x2="248" y1="80.5" y2="80.5"></line><line class="axis" x1="20.5" x2="20.5" y1="80" y2="85"></line><text class="time" x="20.5" y="96" text-anchor="middle">0 s</text><line class="axis" x1="99.5" x2="99.5" y1="80" y2="85"></line><text class="time" x="99.5" y="96" text-anchor="middle">1 s</text><line class="axis" x1="177.5" x2="177.5" y1="80" y2="85"></line><text class="time" x="177.5" y="96" text-anchor="middle">2 s</text><line class="tap" stroke="url(#small-tap-stem)" x1="23.3" x2="23.3" y1="80" y2="60.78" stroke-width="1.96"></line><circle class="tap-head" cx="23.3" cy="60.78" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="36.73" x2="36.73" y1="80" y2="68.84" stroke-width="1.96"></line><circle class="tap-head" cx="36.73" cy="68.84" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="46.7" x2="46.7" y1="80" y2="63.57" stroke-width="1.96"></line><circle class="tap-head" cx="46.7" cy="63.57" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="65.23" x2="65.23" y1="80" y2="60.78" stroke-width="1.96"></line><circle class="tap-head" cx="65.23" cy="60.78" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="78.9" x2="78.9" y1="80" y2="68.84" stroke-width="1.96"></line><circle class="tap-head" cx="78.9" cy="68.84" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="79.76" x2="79.76" y1="80" y2="54.27" stroke-width="1.96"></line><circle class="tap-head" cx="79.76" cy="54.27" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="80.39" x2="80.39" y1="80" y2="63.26" stroke-width="1.96"></line><circle class="tap-head" cx="80.39" cy="63.26" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="82.67" x2="82.67" y1="80" y2="53.03" stroke-width="1.96"></line><circle class="tap-head" cx="82.67" cy="53.03" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="86.83" x2="86.83" y1="80" y2="64.81" stroke-width="1.96"></line><circle class="tap-head" cx="86.83" cy="64.81" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="89.58" x2="89.58" y1="80" y2="54.58" stroke-width="1.96"></line><circle class="tap-head" cx="89.58" cy="54.58" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="101.51" x2="101.51" y1="80" y2="57.37" stroke-width="1.96"></line><circle class="tap-head" cx="101.51" cy="57.37" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="108.03" x2="108.03" y1="80" y2="50.86" stroke-width="1.96"></line><circle class="tap-head" cx="108.03" cy="50.86" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="117.06" x2="117.06" y1="80" y2="49.62" stroke-width="1.96"></line><circle class="tap-head" cx="117.06" cy="49.62" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="121.14" x2="121.14" y1="80" y2="68.84" stroke-width="1.96"></line><circle class="tap-head" cx="121.14" cy="68.84" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="123.81" x2="123.81" y1="80" y2="50.86" stroke-width="1.96"></line><circle class="tap-head" cx="123.81" cy="50.86" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="124.13" x2="124.13" y1="80" y2="53.65" stroke-width="1.96"></line><circle class="tap-head" cx="124.13" cy="53.65" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="135.28" x2="135.28" y1="80" y2="61.4" stroke-width="1.96"></line><circle class="tap-head" cx="135.28" cy="61.4" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="138.66" x2="138.66" y1="80" y2="60.16" stroke-width="1.96"></line><circle class="tap-head" cx="138.66" cy="60.16" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="147.61" x2="147.61" y1="80" y2="52.72" stroke-width="1.96"></line><circle class="tap-head" cx="147.61" cy="52.72" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="148.39" x2="148.39" y1="80" y2="63.26" stroke-width="1.96"></line><circle class="tap-head" cx="148.39" cy="63.26" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="176.43" x2="176.43" y1="80" y2="59.54" stroke-width="1.96"></line><circle class="tap-head" cx="176.43" cy="59.54" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="178" x2="178" y1="80" y2="66.36" stroke-width="1.96"></line><circle class="tap-head" cx="178" cy="66.36" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="185.38" x2="185.38" y1="80" y2="49.62" stroke-width="1.96"></line><circle class="tap-head" cx="185.38" cy="49.62" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="193.55" x2="193.55" y1="80" y2="56.75" stroke-width="1.96"></line><circle class="tap-head" cx="193.55" cy="56.75" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="196.61" x2="196.61" y1="80" y2="67.29" stroke-width="1.96"></line><circle class="tap-head" cx="196.61" cy="67.29" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="213.65" x2="213.65" y1="80" y2="53.03" stroke-width="1.96"></line><circle class="tap-head" cx="213.65" cy="53.03" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="214.67" x2="214.67" y1="80" y2="65.12" stroke-width="1.96"></line><circle class="tap-head" cx="214.67" cy="65.12" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="221.27" x2="221.27" y1="80" y2="65.43" stroke-width="1.96"></line><circle class="tap-head" cx="221.27" cy="65.43" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="227.63" x2="227.63" y1="80" y2="49.62" stroke-width="1.96"></line><circle class="tap-head" cx="227.63" cy="49.62" r="2.48" stroke-width="0"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="238.07" x2="238.07" y1="80" y2="52.41" stroke-width="1.96"></line><circle class="tap-head" cx="238.07" cy="52.41" r="2.48" stroke-width="0"></circle></svg><span>Rain haptic with random drops</span></a>
+                <a href="/apps/hapticsync/ahap-patterns/explosion"><svg class="timeline-small" viewBox="0 0 260 104" aria-hidden="true"><line class="grid" x1="12" x2="248" y1="18.5" y2="18.5"></line><line class="grid" x1="12" x2="248" y1="49.5" y2="49.5"></line><line class="axis" x1="12" x2="248" y1="80.5" y2="80.5"></line><line class="axis" x1="20.5" x2="20.5" y1="80" y2="85"></line><text class="time" x="20.5" y="96" text-anchor="middle">0 s</text><line class="axis" x1="113.5" x2="113.5" y1="80" y2="85"></line><text class="time" x="113.5" y="96" text-anchor="middle">0.5 s</text><line class="axis" x1="205.5" x2="205.5" y1="80" y2="85"></line><text class="time" x="205.5" y="96" text-anchor="middle">1.0 s</text><path class="hold" fill="url(#small-hold-fill)" d="M20.00,80L20.00,18.00L20.00,18.00L20.00,18.00L242.00,80.00L242.00,80Z"></path><path class="hold-line" d="M20.00,80L20.00,18.00L20.00,18.00L20.00,18.00L242.00,80.00L242.00,80"></path><path class="hold" fill="url(#small-hold-fill)" d="M57.00,80L57.00,42.80L57.00,42.80L57.00,42.80L242.00,80.00L242.00,80Z"></path><path class="hold-line" d="M57.00,80L57.00,42.80L57.00,42.80L57.00,42.80L242.00,80.00L242.00,80"></path><line class="tap" stroke="url(#small-tap-stem)" x1="20" x2="20" y1="80" y2="18" stroke-width="2.5"></line><circle class="tap-head" cx="20" cy="18" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="84.94" x2="84.94" y1="80" y2="50.86" stroke-width="2.5"></line><circle class="tap-head" cx="84.94" cy="50.86" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="87.53" x2="87.53" y1="80" y2="49.62" stroke-width="2.5"></line><circle class="tap-head" cx="87.53" cy="49.62" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="104.17" x2="104.17" y1="80" y2="55.82" stroke-width="2.5"></line><circle class="tap-head" cx="104.17" cy="55.82" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="115.83" x2="115.83" y1="80" y2="62.64" stroke-width="2.5"></line><circle class="tap-head" cx="115.83" cy="62.64" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="129.15" x2="129.15" y1="80" y2="55.82" stroke-width="2.5"></line><circle class="tap-head" cx="129.15" cy="55.82" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="135.07" x2="135.07" y1="80" y2="61.71" stroke-width="2.5"></line><circle class="tap-head" cx="135.07" cy="61.71" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="148.57" x2="148.57" y1="80" y2="49.93" stroke-width="2.5"></line><circle class="tap-head" cx="148.57" cy="49.93" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="180.58" x2="180.58" y1="80" y2="59.85" stroke-width="2.5"></line><circle class="tap-head" cx="180.58" cy="59.85" r="4" stroke-width="2"></circle></svg><span>Explosion haptic that fades with distance</span></a>
+                <a href="/apps/hapticsync/ahap-patterns/ocean-waves"><svg class="timeline-small" viewBox="0 0 260 104" aria-hidden="true"><line class="grid" x1="12" x2="248" y1="18.5" y2="18.5"></line><line class="grid" x1="12" x2="248" y1="49.5" y2="49.5"></line><line class="axis" x1="12" x2="248" y1="80.5" y2="80.5"></line><line class="axis" x1="20.5" x2="20.5" y1="80" y2="85"></line><text class="time" x="20.5" y="96" text-anchor="middle">0 s</text><line class="axis" x1="83.5" x2="83.5" y1="80" y2="85"></line><text class="time" x="83.5" y="96" text-anchor="middle">1 s</text><line class="axis" x1="147.5" x2="147.5" y1="80" y2="85"></line><text class="time" x="147.5" y="96" text-anchor="middle">2 s</text><line class="axis" x1="210.5" x2="210.5" y1="80" y2="85"></line><text class="time" x="210.5" y="96" text-anchor="middle">3 s</text><path class="hold" fill="url(#small-hold-fill)" d="M20.00,80L20.00,80.00L105.63,42.80L105.63,42.80L115.14,80.00L115.14,80Z"></path><path class="hold-line" d="M20.00,80L20.00,80.00L105.63,42.80L105.63,42.80L115.14,80.00L115.14,80"></path><path class="hold" fill="url(#small-hold-fill)" d="M146.86,80L146.86,80.00L232.49,42.80L232.49,42.80L242.00,80.00L242.00,80Z"></path><path class="hold-line" d="M146.86,80L146.86,80.00L232.49,42.80L232.49,42.80L242.00,80.00L242.00,80"></path></svg><span>Ocean Waves haptic for breathing exercises</span></a>
+            </div>
+            <p class="patterns-more"><a class="cta-secondary" href="/apps/hapticsync/ahap-patterns/">Browse all 25 free haptics</a></p>
+        </div>
+    </main>
+
+    <footer class="app-footer">
+        <span>© 2026 Konstantinos Meletiou</span>
+        <a href="/apps/hapticsync/support">Support</a>
+        <a href="/apps/hapticsync/privacy">Privacy Policy</a>
+        <a href="/apps/hapticsync/terms">Terms of Use</a>
+        <a href="/">kmeletiou.me</a>
+    </footer>
+</body>
+</html>

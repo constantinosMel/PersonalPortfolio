@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selection tick haptic for custom pickers on iOS (AHAP)</title>
+    <meta name="description" content="A light, crisp tick for custom dials, sliders and pickers on iPhone. AHAP file and a Swift class that ticks once per step without delay.">
+    <link rel="canonical" href="https://kmeletiou.me/apps/hapticsync/ahap-patterns/selection-tick">
+    <meta property="og:title" content="Selection tick haptic for custom pickers on iOS (AHAP)">
+    <meta property="og:description" content="A light, crisp tick for custom dials, sliders and pickers on iPhone. AHAP file and a Swift class that ticks once per step without delay.">
+    <meta property="og:url" content="https://kmeletiou.me/apps/hapticsync/ahap-patterns/selection-tick">
+    <meta property="og:image" content="https://kmeletiou.me/assets/images/apps/hapticsync.png">
+    <link rel="icon" type="image/png" href="/assets/images/apps/favIcon.png">
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="stylesheet" href="/styles/app-pages.css">
+    <link rel="stylesheet" href="/styles/haptic-timeline.css">
+    <link rel="stylesheet" href="/apps/hapticsync/patterns.css?v=2">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"HapticSync","item":"https://kmeletiou.me/apps/hapticsync"},{"@type":"ListItem","position":2,"name":"Free AHAP patterns","item":"https://kmeletiou.me/apps/hapticsync/ahap-patterns/"},{"@type":"ListItem","position":3,"name":"Selection tick haptic for custom controls","item":"https://kmeletiou.me/apps/hapticsync/ahap-patterns/selection-tick"}]}</script>
+</head>
+<body>
+    <header class="app-header">
+        <nav class="app-header-content">
+            <a class="home" href="/apps/hapticsync"><img src="/assets/images/apps/hapticsync.png" alt="">HapticSync</a>
+            <a href="/apps/hapticsync/support">Support</a>
+            <a href="/apps/hapticsync/privacy">Privacy</a>
+            <a href="/apps/hapticsync/terms">Terms</a>
+        </nav>
+    </header>
+
+    <main class="app-page pattern-page">
+        <svg class="timeline-colors" aria-hidden="true"><defs><linearGradient id="hold-fill" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="16" y2="128"><stop offset="0" stop-color="#4a8df0" stop-opacity="0.5"></stop><stop offset="1" stop-color="#4a8df0" stop-opacity="0.12"></stop></linearGradient><linearGradient id="tap-stem" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="16" y2="128"><stop offset="0" stop-color="#0fb5ae" stop-opacity="1"></stop><stop offset="1" stop-color="#0fb5ae" stop-opacity="0.45"></stop></linearGradient><radialGradient id="tap-glow"><stop offset="0" stop-color="#0fb5ae" stop-opacity="0.38"></stop><stop offset="1" stop-color="#0fb5ae" stop-opacity="0"></stop></radialGradient></defs><defs><linearGradient id="small-hold-fill" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="18" y2="80"><stop offset="0" stop-color="#4a8df0" stop-opacity="0.5"></stop><stop offset="1" stop-color="#4a8df0" stop-opacity="0.12"></stop></linearGradient><linearGradient id="small-tap-stem" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="18" y2="80"><stop offset="0" stop-color="#0fb5ae" stop-opacity="1"></stop><stop offset="1" stop-color="#0fb5ae" stop-opacity="0.45"></stop></linearGradient><radialGradient id="small-tap-glow"><stop offset="0" stop-color="#0fb5ae" stop-opacity="0.38"></stop><stop offset="1" stop-color="#0fb5ae" stop-opacity="0"></stop></radialGradient></defs></svg>
+        <nav class="pattern-crumbs" aria-label="Breadcrumb"><a href="/apps/hapticsync">HapticSync</a> › <a href="/apps/hapticsync/ahap-patterns/">Free AHAP patterns</a></nav>
+        <h1>Selection tick haptic for custom controls</h1>
+        <p class="pattern-intro">One very light tap: 23% intensity and 68% sharpness. It is weaker than Light Tap but sharper, so it feels like a small click and can repeat many times without getting heavy.</p>
+
+        <div class="pattern-example" id="selection-tick">
+            <figure class="haptic-timeline" aria-label="Timeline of Selection tick: 1 tap. The exact values are in the table.">
+                <div class="timeline-key" aria-hidden="true"><span class="key-tap">1 tap</span></div>
+                <svg class="timeline-static" viewBox="0 0 340 156" aria-hidden="true"><line class="grid" x1="52" x2="326" y1="16.5" y2="16.5"></line><text x="44" y="20.5" text-anchor="end">100%</text><line class="grid" x1="52" x2="326" y1="72.5" y2="72.5"></line><text x="44" y="76.5" text-anchor="end">50%</text><line class="axis" x1="52" x2="326" y1="128.5" y2="128.5"></line><text x="44" y="132.5" text-anchor="end">0%</text><line class="axis" x1="170.5" x2="170.5" y1="128" y2="133"></line><text class="time" x="170.5" y="148" text-anchor="middle">0 s</text><circle cx="170" cy="102.24" r="34" fill="url(#tap-glow)"></circle><line class="tap" stroke="url(#tap-stem)" x1="170" x2="170" y1="128" y2="102.24" stroke-width="4"></line><circle class="tap-head" cx="170" cy="102.24" r="6" stroke-width="2"></circle><text class="value" x="188" y="102">23% intensity</text><text x="188" y="119">68% sharpness</text></svg>
+            </figure>
+            <div class="pattern-buttons">
+                <a class="cta-primary" href="https://kmeletiou.me/hs?h=AQ5TZWxlY3Rpb24gdGlja6QDAQAALog" aria-label="Feel it: Selection tick">Feel it</a>
+                <a class="cta-secondary" href="/apps/hapticsync/ahap-patterns/selection-tick.ahap" download="selection-tick.ahap" aria-label="Get .ahap: Selection tick">Get .ahap</a>
+            </div>
+            <div class="pattern-scan on-computer">
+                <img src="/apps/hapticsync/ahap-patterns/selection-tick-qr.svg" width="112" height="112" loading="lazy" alt="QR code that opens Selection tick on an iPhone">
+                <span>On a computer? Scan this with your iPhone's camera to feel Selection tick.</span>
+            </div>
+            <div class="pattern-table" tabindex="0" role="region" aria-label="Values of Selection tick">
+                <table>
+                    <thead><tr><th scope="col">Starts</th><th scope="col">Event</th><th scope="col">Intensity</th><th scope="col">Sharpness</th></tr></thead>
+                    <tbody>
+                        <tr><td>0 s</td><td>Tap</td><td>23%</td><td>68%</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <p class="pattern-hint">Feel it opens a page for the haptic. On your iPhone, use Safari: open the App Clip card if it appears, or tap Open in the HapticSync banner at the top. Then tap Feel It.</p>
+        <p class="pattern-app">Get HapticSync to play, change and export haptics like this one.</p>
+        <a href="https://apps.apple.com/app/hapticsync-vibration-studio/id6743813963"><img class="app-store-badge" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" width="156" alt="Download on the App Store"></a>
+
+        <div class="patterns-text">
+            <h2>When to use it</h2>
+            <p>Use it in controls you draw yourself: a dial, a ruler, a color wheel or a slider that snaps to steps. Standard pickers, switches and sliders already play Apple's own haptics on supported iPhones, so adding this to them would double the feedback.</p>
+<p>If you don't need a custom feel, <a href="https://developer.apple.com/documentation/uikit/uiselectionfeedbackgenerator">UISelectionFeedbackGenerator</a> does the same job without a file.</p>
+        </div>
+
+        <div class="patterns-text">
+            <h2>Swift code</h2>
+            <p>Two things go wrong with ticks: they play on every drag update, or they lag behind the finger. This class ticks only when the step changes, and keeps the engine and player ready for the whole drag:</p>
+            <pre class="pattern-code" tabindex="0" role="region" aria-label="Swift code"><code>import CoreHaptics
+
+/// Keeps one player ready, so a tick starts with as little delay as possible.
+@MainActor
+final class SelectionTicker {
+    private var engine: CHHapticEngine?
+    private var player: CHHapticPatternPlayer?
+    private var lastStep: Int?
+
+    /// Call when the drag begins.
+    func begin(at step: Int) {
+        lastStep = step
+        guard CHHapticEngine.capabilitiesForHardware().supportsHaptics,
+              let url = Bundle.main.url(forResource: &quot;selection-tick&quot;,
+                                        withExtension: &quot;ahap&quot;) else { return }
+        do {
+            let engine = try CHHapticEngine()
+            engine.playsHapticsOnly = true
+            try engine.start()
+            player = try engine.makePlayer(with: CHHapticPattern(contentsOf: url))
+            self.engine = engine
+        } catch {
+            print(&quot;No ticks this time: \(error.localizedDescription)&quot;)
+        }
+    }
+
+    /// Call on every drag update. It ticks only when the step changes.
+    func move(to step: Int) {
+        guard step != lastStep else { return }
+        lastStep = step
+        try? player?.start(atTime: CHHapticTimeImmediate)
+    }
+
+    /// Call when the drag ends.
+    func end() {
+        engine?.stop()
+        engine = nil
+        player = nil
+    }
+}</code></pre>
+            <pre class="pattern-code" tabindex="0" role="region" aria-label="Swift example call"><code>ticker.begin(at: step)     // the drag starts
+ticker.move(to: newStep)   // on every update
+ticker.end()               // the drag ends</code></pre>
+            <p>To play the file as it is, add it to your app target and call:</p>
+            <pre class="pattern-code" tabindex="0" role="region" aria-label="Swift call for the file"><code>HapticPlayer.shared.play(&quot;selection-tick&quot;)</code></pre>
+            <details class="pattern-details">
+                <summary>The HapticPlayer class</summary>
+                <pre class="pattern-code" tabindex="0" role="region" aria-label="HapticPlayer class"><code>import CoreHaptics
+
+@MainActor
+final class HapticPlayer {
+    static let shared = HapticPlayer()
+
+    // Keep the engine: if it's released, the haptic stops.
+    private var engine: CHHapticEngine?
+
+    /// Plays an .ahap file from the app bundle.
+    func play(_ name: String) {
+        guard let url = Bundle.main.url(forResource: name,
+                                        withExtension: &quot;ahap&quot;) else {
+            print(&quot;\(name).ahap isn't in the app bundle&quot;)
+            return
+        }
+        run { try $0.playPattern(from: url) }
+    }
+
+    /// Plays a pattern made in code.
+    func play(_ pattern: CHHapticPattern) {
+        run { engine in
+            let player = try engine.makePlayer(with: pattern)
+            try player.start(atTime: CHHapticTimeImmediate)
+        }
+    }
+
+    private func run(_ play: (CHHapticEngine) throws -&gt; Void) {
+        // iPad, Mac and the Simulator can't play haptics.
+        let hardware = CHHapticEngine.capabilitiesForHardware()
+        guard hardware.supportsHaptics else { return }
+        do {
+            let engine = try self.engine ?? CHHapticEngine()
+            self.engine = engine
+            engine.playsHapticsOnly = true
+            engine.isAutoShutdownEnabled = true
+            try engine.start() // also restarts it after a reset or shutdown
+            try play(engine)
+        } catch {
+            engine = nil // start fresh next time
+            print(&quot;Couldn't play the haptic: \(error.localizedDescription)&quot;)
+        }
+    }
+}</code></pre>
+            </details>
+        </div>
+
+        <div class="patterns-text">
+            <h2>Make it yours</h2>
+            <ul>
+                <li>Make every tenth step stronger, like the long lines on a ruler: play <a href="/apps/hapticsync/ahap-patterns/light-medium-heavy-tap">Medium Tap</a> there instead.</li>
+                <li>At the first and last step, play something duller, such as <a href="/apps/hapticsync/ahap-patterns/error">Invalid Action</a>, so people feel the end of the range.</li>
+                <li>If the steps pass very quickly, tick on every second or fifth step.</li>
+            </ul>
+            <p>You can edit the .ahap file as text, or open the haptic in HapticSync and move it around on a timeline while you feel the changes. Creating and editing are free, and so are your first 3 exports.</p>
+            <a href="https://apps.apple.com/app/hapticsync-vibration-studio/id6743813963"><img class="app-store-badge" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" width="156" alt="Download on the App Store"></a>
+        </div>
+
+        <div class="patterns-text">
+            <h2>Related haptics</h2>
+            <div class="pattern-related">
+                <a href="/apps/hapticsync/ahap-patterns/light-medium-heavy-tap"><svg class="timeline-small" viewBox="0 0 260 104" aria-hidden="true"><line class="grid" x1="12" x2="248" y1="18.5" y2="18.5"></line><line class="grid" x1="12" x2="248" y1="49.5" y2="49.5"></line><line class="axis" x1="12" x2="248" y1="80.5" y2="80.5"></line><line class="axis" x1="130.5" x2="130.5" y1="80" y2="85"></line><text class="time" x="130.5" y="96" text-anchor="middle">0 s</text><circle cx="130" cy="55.2" r="27.2" fill="url(#small-tap-glow)"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="130" x2="130" y1="80" y2="55.2" stroke-width="3.2"></line><circle class="tap-head" cx="130" cy="55.2" r="4.8" stroke-width="2"></circle><text class="value" x="144.4" y="54">40% intensity</text></svg><span>Light, medium and heavy taps compared</span></a>
+                <a href="/apps/hapticsync/ahap-patterns/typewriter"><svg class="timeline-small" viewBox="0 0 260 104" aria-hidden="true"><line class="grid" x1="12" x2="248" y1="18.5" y2="18.5"></line><line class="grid" x1="12" x2="248" y1="49.5" y2="49.5"></line><line class="axis" x1="12" x2="248" y1="80.5" y2="80.5"></line><line class="axis" x1="20.5" x2="20.5" y1="80" y2="85"></line><text class="time" x="20.5" y="96" text-anchor="middle">0 s</text><line class="axis" x1="83.5" x2="83.5" y1="80" y2="85"></line><text class="time" x="83.5" y="96" text-anchor="middle">0.5 s</text><line class="axis" x1="147.5" x2="147.5" y1="80" y2="85"></line><text class="time" x="147.5" y="96" text-anchor="middle">1.0 s</text><line class="axis" x1="210.5" x2="210.5" y1="80" y2="85"></line><text class="time" x="210.5" y="96" text-anchor="middle">1.5 s</text><line class="tap" stroke="url(#small-tap-stem)" x1="23.17" x2="23.17" y1="80" y2="47.45" stroke-width="2.5"></line><circle class="tap-head" cx="23.17" cy="47.45" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="51.97" x2="51.97" y1="80" y2="35.67" stroke-width="2.5"></line><circle class="tap-head" cx="51.97" cy="35.67" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="54.89" x2="54.89" y1="80" y2="34.74" stroke-width="2.5"></line><circle class="tap-head" cx="54.89" cy="34.74" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="60.59" x2="60.59" y1="80" y2="36.91" stroke-width="2.5"></line><circle class="tap-head" cx="60.59" cy="36.91" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="60.85" x2="60.85" y1="80" y2="42.8" stroke-width="2.5"></line><circle class="tap-head" cx="60.85" cy="42.8" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="64.91" x2="64.91" y1="80" y2="47.45" stroke-width="2.5"></line><circle class="tap-head" cx="64.91" cy="47.45" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="87.11" x2="87.11" y1="80" y2="35.36" stroke-width="2.5"></line><circle class="tap-head" cx="87.11" cy="35.36" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="113.75" x2="113.75" y1="80" y2="40.32" stroke-width="2.5"></line><circle class="tap-head" cx="113.75" cy="40.32" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="135.57" x2="135.57" y1="80" y2="40.32" stroke-width="2.5"></line><circle class="tap-head" cx="135.57" cy="40.32" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="146.35" x2="146.35" y1="80" y2="47.76" stroke-width="2.5"></line><circle class="tap-head" cx="146.35" cy="47.76" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="176.67" x2="176.67" y1="80" y2="30.71" stroke-width="2.5"></line><circle class="tap-head" cx="176.67" cy="30.71" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="191.38" x2="191.38" y1="80" y2="38.77" stroke-width="2.5"></line><circle class="tap-head" cx="191.38" cy="38.77" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="235.66" x2="235.66" y1="80" y2="18" stroke-width="2.5"></line><circle class="tap-head" cx="235.66" cy="18" r="4" stroke-width="2"></circle></svg><span>Typewriter haptic for animated text</span></a>
+                <a href="/apps/hapticsync/ahap-patterns/error"><svg class="timeline-small" viewBox="0 0 260 104" aria-hidden="true"><line class="grid" x1="12" x2="248" y1="18.5" y2="18.5"></line><line class="grid" x1="12" x2="248" y1="49.5" y2="49.5"></line><line class="axis" x1="12" x2="248" y1="80.5" y2="80.5"></line><line class="axis" x1="20.5" x2="20.5" y1="80" y2="85"></line><text class="time" x="20.5" y="96" text-anchor="middle">0 s</text><line class="axis" x1="109.5" x2="109.5" y1="80" y2="85"></line><text class="time" x="109.5" y="96" text-anchor="middle">0.1 s</text><line class="axis" x1="198.5" x2="198.5" y1="80" y2="85"></line><text class="time" x="198.5" y="96" text-anchor="middle">0.2 s</text><line class="tap" stroke="url(#small-tap-stem)" x1="20" x2="20" y1="80" y2="18" stroke-width="2.5"></line><circle class="tap-head" cx="20" cy="18" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="108.8" x2="108.8" y1="80" y2="24.2" stroke-width="2.5"></line><circle class="tap-head" cx="108.8" cy="24.2" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="197.6" x2="197.6" y1="80" y2="30.4" stroke-width="2.5"></line><circle class="tap-head" cx="197.6" cy="30.4" r="4" stroke-width="2"></circle></svg><span>Error haptic with a matching shake animation</span></a>
+            </div>
+            <p class="patterns-more"><a class="cta-secondary" href="/apps/hapticsync/ahap-patterns/">Browse all 25 free haptics</a></p>
+        </div>
+    </main>
+
+    <footer class="app-footer">
+        <span>© 2026 Konstantinos Meletiou</span>
+        <a href="/apps/hapticsync/support">Support</a>
+        <a href="/apps/hapticsync/privacy">Privacy Policy</a>
+        <a href="/apps/hapticsync/terms">Terms of Use</a>
+        <a href="/">kmeletiou.me</a>
+    </footer>
+</body>
+</html>

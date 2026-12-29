@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iOS success haptic: AHAP file and SwiftUI code</title>
+    <meta name="description" content="A success haptic for iPhone: two rising taps, 0.12 s apart. Get the AHAP file, the exact values, a quieter version and a SwiftUI example.">
+    <link rel="canonical" href="https://kmeletiou.me/apps/hapticsync/ahap-patterns/success">
+    <meta property="og:title" content="iOS success haptic: AHAP file and SwiftUI code">
+    <meta property="og:description" content="A success haptic for iPhone: two rising taps, 0.12 s apart. Get the AHAP file, the exact values, a quieter version and a SwiftUI example.">
+    <meta property="og:url" content="https://kmeletiou.me/apps/hapticsync/ahap-patterns/success">
+    <meta property="og:image" content="https://kmeletiou.me/assets/images/apps/hapticsync.png">
+    <link rel="icon" type="image/png" href="/assets/images/apps/favIcon.png">
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="stylesheet" href="/styles/app-pages.css">
+    <link rel="stylesheet" href="/styles/haptic-timeline.css">
+    <link rel="stylesheet" href="/apps/hapticsync/patterns.css?v=2">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"HapticSync","item":"https://kmeletiou.me/apps/hapticsync"},{"@type":"ListItem","position":2,"name":"Free AHAP patterns","item":"https://kmeletiou.me/apps/hapticsync/ahap-patterns/"},{"@type":"ListItem","position":3,"name":"Success haptic for iOS","item":"https://kmeletiou.me/apps/hapticsync/ahap-patterns/success"}]}</script>
+</head>
+<body>
+    <header class="app-header">
+        <nav class="app-header-content">
+            <a class="home" href="/apps/hapticsync"><img src="/assets/images/apps/hapticsync.png" alt="">HapticSync</a>
+            <a href="/apps/hapticsync/support">Support</a>
+            <a href="/apps/hapticsync/privacy">Privacy</a>
+            <a href="/apps/hapticsync/terms">Terms</a>
+        </nav>
+    </header>
+
+    <main class="app-page pattern-page">
+        <svg class="timeline-colors" aria-hidden="true"><defs><linearGradient id="hold-fill" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="16" y2="128"><stop offset="0" stop-color="#4a8df0" stop-opacity="0.5"></stop><stop offset="1" stop-color="#4a8df0" stop-opacity="0.12"></stop></linearGradient><linearGradient id="tap-stem" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="16" y2="128"><stop offset="0" stop-color="#0fb5ae" stop-opacity="1"></stop><stop offset="1" stop-color="#0fb5ae" stop-opacity="0.45"></stop></linearGradient><radialGradient id="tap-glow"><stop offset="0" stop-color="#0fb5ae" stop-opacity="0.38"></stop><stop offset="1" stop-color="#0fb5ae" stop-opacity="0"></stop></radialGradient></defs><defs><linearGradient id="small-hold-fill" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="18" y2="80"><stop offset="0" stop-color="#4a8df0" stop-opacity="0.5"></stop><stop offset="1" stop-color="#4a8df0" stop-opacity="0.12"></stop></linearGradient><linearGradient id="small-tap-stem" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="18" y2="80"><stop offset="0" stop-color="#0fb5ae" stop-opacity="1"></stop><stop offset="1" stop-color="#0fb5ae" stop-opacity="0.45"></stop></linearGradient><radialGradient id="small-tap-glow"><stop offset="0" stop-color="#0fb5ae" stop-opacity="0.38"></stop><stop offset="1" stop-color="#0fb5ae" stop-opacity="0"></stop></radialGradient></defs></svg>
+        <nav class="pattern-crumbs" aria-label="Breadcrumb"><a href="/apps/hapticsync">HapticSync</a> › <a href="/apps/hapticsync/ahap-patterns/">Free AHAP patterns</a></nav>
+        <h1>Success haptic for iOS</h1>
+        <p class="pattern-intro">Two quick taps that rise. The first plays at 70% intensity and the second at full strength 0.12 seconds later. Sharpness climbs too, from 50% to 90%, so it ends on a bright note.</p>
+
+        <div class="pattern-example" id="success">
+            <h2>Success</h2>
+            <figure class="haptic-timeline" aria-label="Timeline of Success: 2 taps, 0.17 s. The exact values are in the table.">
+                <div class="timeline-key" aria-hidden="true"><span class="key-tap">2 taps</span><span class="timeline-length">0.17 s</span></div>
+                <svg class="timeline-static" viewBox="0 0 340 156" aria-hidden="true"><line class="grid" x1="52" x2="326" y1="16.5" y2="16.5"></line><text x="44" y="20.5" text-anchor="end">100%</text><line class="grid" x1="52" x2="326" y1="72.5" y2="72.5"></line><text x="44" y="76.5" text-anchor="end">50%</text><line class="axis" x1="52" x2="326" y1="128.5" y2="128.5"></line><text x="44" y="132.5" text-anchor="end">0%</text><line class="axis" x1="62.5" x2="62.5" y1="128" y2="133"></line><text class="time" x="62.5" y="148" text-anchor="middle">0 s</text><line class="axis" x1="138.5" x2="138.5" y1="128" y2="133"></line><text class="time" x="138.5" y="148" text-anchor="middle">0.05 s</text><line class="axis" x1="214.5" x2="214.5" y1="128" y2="133"></line><text class="time" x="214.5" y="148" text-anchor="middle">0.10 s</text><line class="axis" x1="290.5" x2="290.5" y1="128" y2="133"></line><text class="time" x="290.5" y="148" text-anchor="middle">0.15 s</text><line class="tap" stroke="url(#tap-stem)" x1="62" x2="62" y1="128" y2="49.6" stroke-width="2.5"></line><circle class="tap-head" cx="62" cy="49.6" r="5" stroke-width="2"></circle><line class="tap" stroke="url(#tap-stem)" x1="244.12" x2="244.12" y1="128" y2="16" stroke-width="2.5"></line><circle class="tap-head" cx="244.12" cy="16" r="5" stroke-width="2"></circle></svg>
+            </figure>
+            <div class="pattern-buttons">
+                <a class="cta-primary" href="https://kmeletiou.me/hs?h=AQdTdWNjZXNzqgECAACMZAB4yLQ" aria-label="Feel it: Success">Feel it</a>
+                <a class="cta-secondary" href="/apps/hapticsync/ahap-patterns/success.ahap" download="success.ahap" aria-label="Get .ahap: Success">Get .ahap</a>
+            </div>
+            <div class="pattern-scan on-computer">
+                <img src="/apps/hapticsync/ahap-patterns/success-qr.svg" width="112" height="112" loading="lazy" alt="QR code that opens Success on an iPhone">
+                <span>On a computer? Scan this with your iPhone's camera to feel Success.</span>
+            </div>
+            <div class="pattern-table" tabindex="0" role="region" aria-label="Values of Success">
+                <table>
+                    <thead><tr><th scope="col">Starts</th><th scope="col">Event</th><th scope="col">Intensity</th><th scope="col">Sharpness</th></tr></thead>
+                    <tbody>
+                        <tr><td>0 s</td><td>Tap</td><td>70%</td><td>50%</td></tr>
+                        <tr><td>0.12 s</td><td>Tap</td><td>100%</td><td>90%</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="pattern-example" id="action-confirmed">
+            <h2>Action confirmed</h2>
+            <figure class="haptic-timeline" aria-label="Timeline of Action confirmed: 2 taps, 0.42 s. The exact values are in the table.">
+                <div class="timeline-key" aria-hidden="true"><span class="key-tap">2 taps</span><span class="timeline-length">0.42 s</span></div>
+                <svg class="timeline-static" viewBox="0 0 340 156" aria-hidden="true"><line class="grid" x1="52" x2="326" y1="16.5" y2="16.5"></line><text x="44" y="20.5" text-anchor="end">100%</text><line class="grid" x1="52" x2="326" y1="72.5" y2="72.5"></line><text x="44" y="76.5" text-anchor="end">50%</text><line class="axis" x1="52" x2="326" y1="128.5" y2="128.5"></line><text x="44" y="132.5" text-anchor="end">0%</text><line class="axis" x1="62.5" x2="62.5" y1="128" y2="133"></line><text class="time" x="62.5" y="148" text-anchor="middle">0 s</text><line class="axis" x1="123.5" x2="123.5" y1="128" y2="133"></line><text class="time" x="123.5" y="148" text-anchor="middle">0.1 s</text><line class="axis" x1="185.5" x2="185.5" y1="128" y2="133"></line><text class="time" x="185.5" y="148" text-anchor="middle">0.2 s</text><line class="axis" x1="246.5" x2="246.5" y1="128" y2="133"></line><text class="time" x="246.5" y="148" text-anchor="middle">0.3 s</text><line class="axis" x1="308.5" x2="308.5" y1="128" y2="133"></line><text class="time" x="308.5" y="148" text-anchor="middle">0.4 s</text><line class="tap" stroke="url(#tap-stem)" x1="62" x2="62" y1="128" y2="101.12" stroke-width="2.5"></line><circle class="tap-head" cx="62" cy="101.12" r="5" stroke-width="2"></circle><line class="tap" stroke="url(#tap-stem)" x1="117.29" x2="117.29" y1="128" y2="63.04" stroke-width="2.5"></line><circle class="tap-head" cx="117.29" cy="63.04" r="5" stroke-width="2"></circle></svg>
+            </figure>
+            <div class="pattern-buttons">
+                <a class="cta-primary" href="https://kmeletiou.me/hs?h=ARBBY3Rpb24gY29uZmlybWVkpAMCAAAwRABadHg" aria-label="Feel it: Action confirmed">Feel it</a>
+                <a class="cta-secondary" href="/apps/hapticsync/ahap-patterns/action-confirmed.ahap" download="action-confirmed.ahap" aria-label="Get .ahap: Action confirmed">Get .ahap</a>
+            </div>
+            <div class="pattern-scan on-computer">
+                <img src="/apps/hapticsync/ahap-patterns/action-confirmed-qr.svg" width="112" height="112" loading="lazy" alt="QR code that opens Action confirmed on an iPhone">
+                <span>On a computer? Scan this with your iPhone's camera to feel Action confirmed.</span>
+            </div>
+            <div class="pattern-table" tabindex="0" role="region" aria-label="Values of Action confirmed">
+                <table>
+                    <thead><tr><th scope="col">Starts</th><th scope="col">Event</th><th scope="col">Intensity</th><th scope="col">Sharpness</th></tr></thead>
+                    <tbody>
+                        <tr><td>0 s</td><td>Tap</td><td>24%</td><td>34%</td></tr>
+                        <tr><td>0.09 s</td><td>Tap</td><td>58%</td><td>60%</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <p class="pattern-hint">Feel it opens a page for the haptic. On your iPhone, use Safari: open the App Clip card if it appears, or tap Open in the HapticSync banner at the top. Then tap Feel It.</p>
+        <p class="pattern-app">Get HapticSync to play, change and export haptics like this one.</p>
+        <a href="https://apps.apple.com/app/hapticsync-vibration-studio/id6743813963"><img class="app-store-badge" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" width="156" alt="Download on the App Store"></a>
+
+        <div class="patterns-text">
+            <h2>When to use it</h2>
+            <p>Play it when you know the result, not when the button is pressed: after the payment goes through, the file uploads or the form is accepted.</p>
+<p>Action Confirmed has the same rising shape but is much lighter, at 24% and then 58%. Use that one for small things people do often, such as adding an item to a list, and keep Success for the moment that matters.</p>
+<p>iOS also has a standard success haptic: <code>.sensoryFeedback(.success, trigger: saved)</code> in SwiftUI, or <a href="https://developer.apple.com/documentation/uikit/uinotificationfeedbackgenerator">UINotificationFeedbackGenerator</a> in UIKit. People know it from other apps, so it's a good default. Use a file when you want to control the timing or match your own animation or sound.</p>
+        </div>
+
+        <div class="patterns-text">
+            <h2>Swift code</h2>
+            <p>This button waits for the work to finish, then plays Success or <a href="/apps/hapticsync/ahap-patterns/error">Error</a>. The label changes too, so nobody has to rely on the haptic:</p>
+            <pre class="pattern-code" tabindex="0" role="region" aria-label="Swift code"><code>import SwiftUI
+
+struct SaveButton: View {
+    let save: () async throws -&gt; Void
+    @State private var status = &quot;Save&quot;
+
+    var body: some View {
+        Button(status) {
+            Task {
+                do {
+                    try await save()
+                    status = &quot;Saved&quot;
+                    HapticPlayer.shared.play(&quot;success&quot;)
+                } catch {
+                    status = &quot;Couldn't save. Try again&quot;
+                    HapticPlayer.shared.play(&quot;error&quot;)
+                }
+            }
+        }
+    }
+}</code></pre>
+            <p>To play the files as they are, add them to your app target and call:</p>
+            <pre class="pattern-code" tabindex="0" role="region" aria-label="Swift call for the file"><code>HapticPlayer.shared.play(&quot;success&quot;)
+HapticPlayer.shared.play(&quot;action-confirmed&quot;)</code></pre>
+            <details class="pattern-details">
+                <summary>The HapticPlayer class</summary>
+                <pre class="pattern-code" tabindex="0" role="region" aria-label="HapticPlayer class"><code>import CoreHaptics
+
+@MainActor
+final class HapticPlayer {
+    static let shared = HapticPlayer()
+
+    // Keep the engine: if it's released, the haptic stops.
+    private var engine: CHHapticEngine?
+
+    /// Plays an .ahap file from the app bundle.
+    func play(_ name: String) {
+        guard let url = Bundle.main.url(forResource: name,
+                                        withExtension: &quot;ahap&quot;) else {
+            print(&quot;\(name).ahap isn't in the app bundle&quot;)
+            return
+        }
+        run { try $0.playPattern(from: url) }
+    }
+
+    /// Plays a pattern made in code.
+    func play(_ pattern: CHHapticPattern) {
+        run { engine in
+            let player = try engine.makePlayer(with: pattern)
+            try player.start(atTime: CHHapticTimeImmediate)
+        }
+    }
+
+    private func run(_ play: (CHHapticEngine) throws -&gt; Void) {
+        // iPad, Mac and the Simulator can't play haptics.
+        let hardware = CHHapticEngine.capabilitiesForHardware()
+        guard hardware.supportsHaptics else { return }
+        do {
+            let engine = try self.engine ?? CHHapticEngine()
+            self.engine = engine
+            engine.playsHapticsOnly = true
+            engine.isAutoShutdownEnabled = true
+            try engine.start() // also restarts it after a reset or shutdown
+            try play(engine)
+        } catch {
+            engine = nil // start fresh next time
+            print(&quot;Couldn't play the haptic: \(error.localizedDescription)&quot;)
+        }
+    }
+}</code></pre>
+            </details>
+        </div>
+
+        <div class="patterns-text">
+            <h2>Make it yours</h2>
+            <ul>
+                <li>Line the second tap up with your animation. If the checkmark lands at 0.2 s, move that tap from 0.12 to 0.2 s.</li>
+                <li>Bring the taps closer for a snappier feel. Action Confirmed uses 0.09 s.</li>
+                <li>Keep the second tap stronger than the first. The other way round it is a <a href="/apps/hapticsync/ahap-patterns/warning">warning</a>.</li>
+            </ul>
+            <p>You can edit the .ahap file as text, or open the haptic in HapticSync and move it around on a timeline while you feel the changes. Creating and editing are free, and so are your first 3 exports.</p>
+            <a href="https://apps.apple.com/app/hapticsync-vibration-studio/id6743813963"><img class="app-store-badge" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" width="156" alt="Download on the App Store"></a>
+        </div>
+
+        <div class="patterns-text">
+            <h2>Related haptics</h2>
+            <div class="pattern-related">
+                <a href="/apps/hapticsync/ahap-patterns/error"><svg class="timeline-small" viewBox="0 0 260 104" aria-hidden="true"><line class="grid" x1="12" x2="248" y1="18.5" y2="18.5"></line><line class="grid" x1="12" x2="248" y1="49.5" y2="49.5"></line><line class="axis" x1="12" x2="248" y1="80.5" y2="80.5"></line><line class="axis" x1="20.5" x2="20.5" y1="80" y2="85"></line><text class="time" x="20.5" y="96" text-anchor="middle">0 s</text><line class="axis" x1="109.5" x2="109.5" y1="80" y2="85"></line><text class="time" x="109.5" y="96" text-anchor="middle">0.1 s</text><line class="axis" x1="198.5" x2="198.5" y1="80" y2="85"></line><text class="time" x="198.5" y="96" text-anchor="middle">0.2 s</text><line class="tap" stroke="url(#small-tap-stem)" x1="20" x2="20" y1="80" y2="18" stroke-width="2.5"></line><circle class="tap-head" cx="20" cy="18" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="108.8" x2="108.8" y1="80" y2="24.2" stroke-width="2.5"></line><circle class="tap-head" cx="108.8" cy="24.2" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="197.6" x2="197.6" y1="80" y2="30.4" stroke-width="2.5"></line><circle class="tap-head" cx="197.6" cy="30.4" r="4" stroke-width="2"></circle></svg><span>Error haptic with a matching shake animation</span></a>
+                <a href="/apps/hapticsync/ahap-patterns/warning"><svg class="timeline-small" viewBox="0 0 260 104" aria-hidden="true"><line class="grid" x1="12" x2="248" y1="18.5" y2="18.5"></line><line class="grid" x1="12" x2="248" y1="49.5" y2="49.5"></line><line class="axis" x1="12" x2="248" y1="80.5" y2="80.5"></line><line class="axis" x1="20.5" x2="20.5" y1="80" y2="85"></line><text class="time" x="20.5" y="96" text-anchor="middle">0 s</text><line class="axis" x1="76.5" x2="76.5" y1="80" y2="85"></line><text class="time" x="76.5" y="96" text-anchor="middle">0.05 s</text><line class="axis" x1="131.5" x2="131.5" y1="80" y2="85"></line><text class="time" x="131.5" y="96" text-anchor="middle">0.10 s</text><line class="axis" x1="187.5" x2="187.5" y1="80" y2="85"></line><text class="time" x="187.5" y="96" text-anchor="middle">0.15 s</text><line class="axis" x1="242.5" x2="242.5" y1="80" y2="85"></line><text class="time" x="242.5" y="96" text-anchor="middle">0.20 s</text><line class="tap" stroke="url(#small-tap-stem)" x1="20" x2="20" y1="80" y2="18" stroke-width="2.5"></line><circle class="tap-head" cx="20" cy="18" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="186.5" x2="186.5" y1="80" y2="42.8" stroke-width="2.5"></line><circle class="tap-head" cx="186.5" cy="42.8" r="4" stroke-width="2"></circle></svg><span>Warning haptic, and when not to use it</span></a>
+                <a href="/apps/hapticsync/ahap-patterns/level-complete"><svg class="timeline-small" viewBox="0 0 260 104" aria-hidden="true"><line class="grid" x1="12" x2="248" y1="18.5" y2="18.5"></line><line class="grid" x1="12" x2="248" y1="49.5" y2="49.5"></line><line class="axis" x1="12" x2="248" y1="80.5" y2="80.5"></line><line class="axis" x1="20.5" x2="20.5" y1="80" y2="85"></line><text class="time" x="20.5" y="96" text-anchor="middle">0 s</text><line class="axis" x1="73.5" x2="73.5" y1="80" y2="85"></line><text class="time" x="73.5" y="96" text-anchor="middle">0.1 s</text><line class="axis" x1="126.5" x2="126.5" y1="80" y2="85"></line><text class="time" x="126.5" y="96" text-anchor="middle">0.2 s</text><line class="axis" x1="179.5" x2="179.5" y1="80" y2="85"></line><text class="time" x="179.5" y="96" text-anchor="middle">0.3 s</text><line class="axis" x1="231.5" x2="231.5" y1="80" y2="85"></line><text class="time" x="231.5" y="96" text-anchor="middle">0.4 s</text><line class="tap" stroke="url(#small-tap-stem)" x1="20" x2="20" y1="80" y2="63.26" stroke-width="2.5"></line><circle class="tap-head" cx="20" cy="63.26" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="83.43" x2="83.43" y1="80" y2="53.34" stroke-width="2.5"></line><circle class="tap-head" cx="83.43" cy="53.34" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="152.14" x2="152.14" y1="80" y2="39.08" stroke-width="2.5"></line><circle class="tap-head" cx="152.14" cy="39.08" r="4" stroke-width="2"></circle></svg><span>Level Complete haptic for star ratings</span></a>
+            </div>
+            <p class="patterns-more"><a class="cta-secondary" href="/apps/hapticsync/ahap-patterns/">Browse all 25 free haptics</a></p>
+        </div>
+    </main>
+
+    <footer class="app-footer">
+        <span>© 2026 Konstantinos Meletiou</span>
+        <a href="/apps/hapticsync/support">Support</a>
+        <a href="/apps/hapticsync/privacy">Privacy Policy</a>
+        <a href="/apps/hapticsync/terms">Terms of Use</a>
+        <a href="/">kmeletiou.me</a>
+    </footer>
+</body>
+</html>

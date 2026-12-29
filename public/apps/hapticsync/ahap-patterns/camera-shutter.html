@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camera shutter haptic for iOS: AHAP and AVFoundation code</title>
+    <meta name="description" content="A two-part shutter click for iPhone as an AHAP file, with exact values and AVFoundation code that plays it after the capture, not during it.">
+    <link rel="canonical" href="https://kmeletiou.me/apps/hapticsync/ahap-patterns/camera-shutter">
+    <meta property="og:title" content="Camera shutter haptic for iOS: AHAP and AVFoundation code">
+    <meta property="og:description" content="A two-part shutter click for iPhone as an AHAP file, with exact values and AVFoundation code that plays it after the capture, not during it.">
+    <meta property="og:url" content="https://kmeletiou.me/apps/hapticsync/ahap-patterns/camera-shutter">
+    <meta property="og:image" content="https://kmeletiou.me/assets/images/apps/hapticsync.png">
+    <link rel="icon" type="image/png" href="/assets/images/apps/favIcon.png">
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="stylesheet" href="/styles/app-pages.css">
+    <link rel="stylesheet" href="/styles/haptic-timeline.css">
+    <link rel="stylesheet" href="/apps/hapticsync/patterns.css?v=2">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"HapticSync","item":"https://kmeletiou.me/apps/hapticsync"},{"@type":"ListItem","position":2,"name":"Free AHAP patterns","item":"https://kmeletiou.me/apps/hapticsync/ahap-patterns/"},{"@type":"ListItem","position":3,"name":"Camera shutter haptic for iOS","item":"https://kmeletiou.me/apps/hapticsync/ahap-patterns/camera-shutter"}]}</script>
+</head>
+<body>
+    <header class="app-header">
+        <nav class="app-header-content">
+            <a class="home" href="/apps/hapticsync"><img src="/assets/images/apps/hapticsync.png" alt="">HapticSync</a>
+            <a href="/apps/hapticsync/support">Support</a>
+            <a href="/apps/hapticsync/privacy">Privacy</a>
+            <a href="/apps/hapticsync/terms">Terms</a>
+        </nav>
+    </header>
+
+    <main class="app-page pattern-page">
+        <svg class="timeline-colors" aria-hidden="true"><defs><linearGradient id="hold-fill" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="16" y2="128"><stop offset="0" stop-color="#4a8df0" stop-opacity="0.5"></stop><stop offset="1" stop-color="#4a8df0" stop-opacity="0.12"></stop></linearGradient><linearGradient id="tap-stem" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="16" y2="128"><stop offset="0" stop-color="#0fb5ae" stop-opacity="1"></stop><stop offset="1" stop-color="#0fb5ae" stop-opacity="0.45"></stop></linearGradient><radialGradient id="tap-glow"><stop offset="0" stop-color="#0fb5ae" stop-opacity="0.38"></stop><stop offset="1" stop-color="#0fb5ae" stop-opacity="0"></stop></radialGradient></defs><defs><linearGradient id="small-hold-fill" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="18" y2="80"><stop offset="0" stop-color="#4a8df0" stop-opacity="0.5"></stop><stop offset="1" stop-color="#4a8df0" stop-opacity="0.12"></stop></linearGradient><linearGradient id="small-tap-stem" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="18" y2="80"><stop offset="0" stop-color="#0fb5ae" stop-opacity="1"></stop><stop offset="1" stop-color="#0fb5ae" stop-opacity="0.45"></stop></linearGradient><radialGradient id="small-tap-glow"><stop offset="0" stop-color="#0fb5ae" stop-opacity="0.38"></stop><stop offset="1" stop-color="#0fb5ae" stop-opacity="0"></stop></radialGradient></defs></svg>
+        <nav class="pattern-crumbs" aria-label="Breadcrumb"><a href="/apps/hapticsync">HapticSync</a> › <a href="/apps/hapticsync/ahap-patterns/">Free AHAP patterns</a></nav>
+        <h1>Camera shutter haptic for iOS</h1>
+        <p class="pattern-intro">Two sharp clicks, 0.08 seconds apart: 70% intensity, then 50%. They stand for the shutter opening and closing. The first is at 100% sharpness and the second at 80%.</p>
+
+        <div class="pattern-example" id="camera-shutter">
+            <figure class="haptic-timeline" aria-label="Timeline of Camera Shutter: 2 taps, 0.13 s. The exact values are in the table.">
+                <div class="timeline-key" aria-hidden="true"><span class="key-tap">2 taps</span><span class="timeline-length">0.13 s</span></div>
+                <svg class="timeline-static" viewBox="0 0 340 156" aria-hidden="true"><line class="grid" x1="52" x2="326" y1="16.5" y2="16.5"></line><text x="44" y="20.5" text-anchor="end">100%</text><line class="grid" x1="52" x2="326" y1="72.5" y2="72.5"></line><text x="44" y="76.5" text-anchor="end">50%</text><line class="axis" x1="52" x2="326" y1="128.5" y2="128.5"></line><text x="44" y="132.5" text-anchor="end">0%</text><line class="axis" x1="62.5" x2="62.5" y1="128" y2="133"></line><text class="time" x="62.5" y="148" text-anchor="middle">0 s</text><line class="axis" x1="161.5" x2="161.5" y1="128" y2="133"></line><text class="time" x="161.5" y="148" text-anchor="middle">0.05 s</text><line class="axis" x1="260.5" x2="260.5" y1="128" y2="133"></line><text class="time" x="260.5" y="148" text-anchor="middle">0.10 s</text><line class="tap" stroke="url(#tap-stem)" x1="62" x2="62" y1="128" y2="49.6" stroke-width="2.5"></line><circle class="tap-head" cx="62" cy="49.6" r="5" stroke-width="2"></circle><line class="tap" stroke="url(#tap-stem)" x1="220.77" x2="220.77" y1="128" y2="72" stroke-width="2.5"></line><circle class="tap-head" cx="220.77" cy="72" r="5" stroke-width="2"></circle></svg>
+            </figure>
+            <div class="pattern-buttons">
+                <a class="cta-primary" href="https://kmeletiou.me/hs?h=AQ5DYW1lcmEgU2h1dHRlcoIBAgAAjMgAUGSg" aria-label="Feel it: Camera Shutter">Feel it</a>
+                <a class="cta-secondary" href="/apps/hapticsync/ahap-patterns/camera-shutter.ahap" download="camera-shutter.ahap" aria-label="Get .ahap: Camera Shutter">Get .ahap</a>
+            </div>
+            <div class="pattern-scan on-computer">
+                <img src="/apps/hapticsync/ahap-patterns/camera-shutter-qr.svg" width="112" height="112" loading="lazy" alt="QR code that opens Camera Shutter on an iPhone">
+                <span>On a computer? Scan this with your iPhone's camera to feel Camera Shutter.</span>
+            </div>
+            <div class="pattern-table" tabindex="0" role="region" aria-label="Values of Camera Shutter">
+                <table>
+                    <thead><tr><th scope="col">Starts</th><th scope="col">Event</th><th scope="col">Intensity</th><th scope="col">Sharpness</th></tr></thead>
+                    <tbody>
+                        <tr><td>0 s</td><td>Tap</td><td>70%</td><td>100%</td></tr>
+                        <tr><td>0.08 s</td><td>Tap</td><td>50%</td><td>80%</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <p class="pattern-hint">Feel it opens a page for the haptic. On your iPhone, use Safari: open the App Clip card if it appears, or tap Open in the HapticSync banner at the top. Then tap Feel It.</p>
+        <p class="pattern-app">Get HapticSync to play, change and export haptics like this one.</p>
+        <a href="https://apps.apple.com/app/hapticsync-vibration-studio/id6743813963"><img class="app-store-badge" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" width="156" alt="Download on the App Store"></a>
+
+        <div class="patterns-text">
+            <h2>When to use it</h2>
+            <p>Use it in a custom camera, a scanner or a screenshot button, or for a photo that is taken inside a game.</p>
+<p>In a real camera, timing matters for another reason. A haptic physically moves the phone, and Apple's <a href="https://developer.apple.com/design/human-interface-guidelines/playing-haptics">haptics guidelines</a> ask you to make sure vibrations don't disturb the camera. Play it when the capture has finished.</p>
+        </div>
+
+        <div class="patterns-text">
+            <h2>Swift code</h2>
+            <p>AVFoundation tells you when that is. This delegate plays the shutter after the whole capture is done, and only if it worked:</p>
+            <pre class="pattern-code" tabindex="0" role="region" aria-label="Swift code"><code>import AVFoundation
+
+final class PhotoCapture: NSObject, AVCapturePhotoCaptureDelegate {
+    /// The whole capture has finished, so a vibration can't blur the photo.
+    func photoOutput(_ output: AVCapturePhotoOutput,
+                     didFinishCaptureFor resolvedSettings: AVCaptureResolvedPhotoSettings,
+                     error: Error?) {
+        guard error == nil else { return }
+        Task { @MainActor in
+            HapticPlayer.shared.play(&quot;camera-shutter&quot;)
+        }
+    }
+}</code></pre>
+            <p>To play the file as it is, add it to your app target and call:</p>
+            <pre class="pattern-code" tabindex="0" role="region" aria-label="Swift call for the file"><code>HapticPlayer.shared.play(&quot;camera-shutter&quot;)</code></pre>
+            <details class="pattern-details">
+                <summary>The HapticPlayer class</summary>
+                <pre class="pattern-code" tabindex="0" role="region" aria-label="HapticPlayer class"><code>import CoreHaptics
+
+@MainActor
+final class HapticPlayer {
+    static let shared = HapticPlayer()
+
+    // Keep the engine: if it's released, the haptic stops.
+    private var engine: CHHapticEngine?
+
+    /// Plays an .ahap file from the app bundle.
+    func play(_ name: String) {
+        guard let url = Bundle.main.url(forResource: name,
+                                        withExtension: &quot;ahap&quot;) else {
+            print(&quot;\(name).ahap isn't in the app bundle&quot;)
+            return
+        }
+        run { try $0.playPattern(from: url) }
+    }
+
+    /// Plays a pattern made in code.
+    func play(_ pattern: CHHapticPattern) {
+        run { engine in
+            let player = try engine.makePlayer(with: pattern)
+            try player.start(atTime: CHHapticTimeImmediate)
+        }
+    }
+
+    private func run(_ play: (CHHapticEngine) throws -&gt; Void) {
+        // iPad, Mac and the Simulator can't play haptics.
+        let hardware = CHHapticEngine.capabilitiesForHardware()
+        guard hardware.supportsHaptics else { return }
+        do {
+            let engine = try self.engine ?? CHHapticEngine()
+            self.engine = engine
+            engine.playsHapticsOnly = true
+            engine.isAutoShutdownEnabled = true
+            try engine.start() // also restarts it after a reset or shutdown
+            try play(engine)
+        } catch {
+            engine = nil // start fresh next time
+            print(&quot;Couldn't play the haptic: \(error.localizedDescription)&quot;)
+        }
+    }
+}</code></pre>
+            </details>
+        </div>
+
+        <div class="patterns-text">
+            <h2>Make it yours</h2>
+            <ul>
+                <li>For a longer exposure, move the second click later, up to the length of the exposure.</li>
+                <li>For a document scanner, one click is enough. Remove the second tap.</li>
+                <li>While your app records audio, iOS mutes haptics by default. <a href="https://developer.apple.com/documentation/avfaudio/avaudiosession/setallowhapticsandsystemsoundsduringrecording(_:)">setAllowHapticsAndSystemSoundsDuringRecording</a> turns them back on, but the microphone may pick them up.</li>
+            </ul>
+            <p>You can edit the .ahap file as text, or open the haptic in HapticSync and move it around on a timeline while you feel the changes. Creating and editing are free, and so are your first 3 exports.</p>
+            <a href="https://apps.apple.com/app/hapticsync-vibration-studio/id6743813963"><img class="app-store-badge" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" width="156" alt="Download on the App Store"></a>
+        </div>
+
+        <div class="patterns-text">
+            <h2>Related haptics</h2>
+            <div class="pattern-related">
+                <a href="/apps/hapticsync/ahap-patterns/typewriter"><svg class="timeline-small" viewBox="0 0 260 104" aria-hidden="true"><line class="grid" x1="12" x2="248" y1="18.5" y2="18.5"></line><line class="grid" x1="12" x2="248" y1="49.5" y2="49.5"></line><line class="axis" x1="12" x2="248" y1="80.5" y2="80.5"></line><line class="axis" x1="20.5" x2="20.5" y1="80" y2="85"></line><text class="time" x="20.5" y="96" text-anchor="middle">0 s</text><line class="axis" x1="83.5" x2="83.5" y1="80" y2="85"></line><text class="time" x="83.5" y="96" text-anchor="middle">0.5 s</text><line class="axis" x1="147.5" x2="147.5" y1="80" y2="85"></line><text class="time" x="147.5" y="96" text-anchor="middle">1.0 s</text><line class="axis" x1="210.5" x2="210.5" y1="80" y2="85"></line><text class="time" x="210.5" y="96" text-anchor="middle">1.5 s</text><line class="tap" stroke="url(#small-tap-stem)" x1="23.17" x2="23.17" y1="80" y2="47.45" stroke-width="2.5"></line><circle class="tap-head" cx="23.17" cy="47.45" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="51.97" x2="51.97" y1="80" y2="35.67" stroke-width="2.5"></line><circle class="tap-head" cx="51.97" cy="35.67" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="54.89" x2="54.89" y1="80" y2="34.74" stroke-width="2.5"></line><circle class="tap-head" cx="54.89" cy="34.74" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="60.59" x2="60.59" y1="80" y2="36.91" stroke-width="2.5"></line><circle class="tap-head" cx="60.59" cy="36.91" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="60.85" x2="60.85" y1="80" y2="42.8" stroke-width="2.5"></line><circle class="tap-head" cx="60.85" cy="42.8" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="64.91" x2="64.91" y1="80" y2="47.45" stroke-width="2.5"></line><circle class="tap-head" cx="64.91" cy="47.45" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="87.11" x2="87.11" y1="80" y2="35.36" stroke-width="2.5"></line><circle class="tap-head" cx="87.11" cy="35.36" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="113.75" x2="113.75" y1="80" y2="40.32" stroke-width="2.5"></line><circle class="tap-head" cx="113.75" cy="40.32" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="135.57" x2="135.57" y1="80" y2="40.32" stroke-width="2.5"></line><circle class="tap-head" cx="135.57" cy="40.32" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="146.35" x2="146.35" y1="80" y2="47.76" stroke-width="2.5"></line><circle class="tap-head" cx="146.35" cy="47.76" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="176.67" x2="176.67" y1="80" y2="30.71" stroke-width="2.5"></line><circle class="tap-head" cx="176.67" cy="30.71" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="191.38" x2="191.38" y1="80" y2="38.77" stroke-width="2.5"></line><circle class="tap-head" cx="191.38" cy="38.77" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="235.66" x2="235.66" y1="80" y2="18" stroke-width="2.5"></line><circle class="tap-head" cx="235.66" cy="18" r="4" stroke-width="2"></circle></svg><span>Typewriter haptic for animated text</span></a>
+                <a href="/apps/hapticsync/ahap-patterns/selection-tick"><svg class="timeline-small" viewBox="0 0 260 104" aria-hidden="true"><line class="grid" x1="12" x2="248" y1="18.5" y2="18.5"></line><line class="grid" x1="12" x2="248" y1="49.5" y2="49.5"></line><line class="axis" x1="12" x2="248" y1="80.5" y2="80.5"></line><line class="axis" x1="130.5" x2="130.5" y1="80" y2="85"></line><text class="time" x="130.5" y="96" text-anchor="middle">0 s</text><circle cx="130" cy="65.74" r="27.2" fill="url(#small-tap-glow)"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="130" x2="130" y1="80" y2="65.74" stroke-width="3.2"></line><circle class="tap-head" cx="130" cy="65.74" r="4.8" stroke-width="2"></circle><text class="value" x="144.4" y="54">23% intensity</text></svg><span>Selection Tick for custom pickers</span></a>
+                <a href="/apps/hapticsync/ahap-patterns/success"><svg class="timeline-small" viewBox="0 0 260 104" aria-hidden="true"><line class="grid" x1="12" x2="248" y1="18.5" y2="18.5"></line><line class="grid" x1="12" x2="248" y1="49.5" y2="49.5"></line><line class="axis" x1="12" x2="248" y1="80.5" y2="80.5"></line><line class="axis" x1="20.5" x2="20.5" y1="80" y2="85"></line><text class="time" x="20.5" y="96" text-anchor="middle">0 s</text><line class="axis" x1="85.5" x2="85.5" y1="80" y2="85"></line><text class="time" x="85.5" y="96" text-anchor="middle">0.05 s</text><line class="axis" x1="151.5" x2="151.5" y1="80" y2="85"></line><text class="time" x="151.5" y="96" text-anchor="middle">0.10 s</text><line class="axis" x1="216.5" x2="216.5" y1="80" y2="85"></line><text class="time" x="216.5" y="96" text-anchor="middle">0.15 s</text><line class="tap" stroke="url(#small-tap-stem)" x1="20" x2="20" y1="80" y2="36.6" stroke-width="2.5"></line><circle class="tap-head" cx="20" cy="36.6" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="176.71" x2="176.71" y1="80" y2="18" stroke-width="2.5"></line><circle class="tap-head" cx="176.71" cy="18" r="4" stroke-width="2"></circle></svg><span>Success haptic timing and SwiftUI code</span></a>
+            </div>
+            <p class="patterns-more"><a class="cta-secondary" href="/apps/hapticsync/ahap-patterns/">Browse all 25 free haptics</a></p>
+        </div>
+    </main>
+
+    <footer class="app-footer">
+        <span>© 2026 Konstantinos Meletiou</span>
+        <a href="/apps/hapticsync/support">Support</a>
+        <a href="/apps/hapticsync/privacy">Privacy Policy</a>
+        <a href="/apps/hapticsync/terms">Terms of Use</a>
+        <a href="/">kmeletiou.me</a>
+    </footer>
+</body>
+</html>

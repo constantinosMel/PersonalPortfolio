@@ -5,10 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HapticSync – Haptics studio for iPhone, iPad and Mac</title>
     <meta name="description" content="Design, preview and export haptic patterns for iOS and Android.">
+    <link rel="canonical" href="https://kmeletiou.me/apps/hapticsync">
     <meta name="apple-itunes-app" content="app-id=6743813963, app-clip-bundle-id=com.kmeletiou.HapticSync.Clip, app-clip-display=card">
     <link rel="icon" type="image/png" href="/assets/images/apps/favIcon.png">
     <link rel="stylesheet" href="/styles/main.css">
     <link rel="stylesheet" href="/styles/app-pages.css">
+    <link rel="stylesheet" href="/styles/haptic-timeline.css">
+    <link rel="stylesheet" href="/apps/hapticsync/patterns.css?v=2">
 </head>
 <body>
     <header class="app-header">
@@ -28,13 +31,84 @@
             <a href="https://apps.apple.com/app/hapticsync-vibration-studio/id6743813963"><img class="app-store-badge" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store"></a>
         </div>
 
+        <!-- Pattern cards: built by tools/hapticsync-patterns -->
+        <svg class="timeline-colors" aria-hidden="true"><defs><linearGradient id="small-hold-fill" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="18" y2="80"><stop offset="0" stop-color="#4a8df0" stop-opacity="0.5"></stop><stop offset="1" stop-color="#4a8df0" stop-opacity="0.12"></stop></linearGradient><linearGradient id="small-tap-stem" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="18" y2="80"><stop offset="0" stop-color="#0fb5ae" stop-opacity="1"></stop><stop offset="1" stop-color="#0fb5ae" stop-opacity="0.45"></stop></linearGradient><radialGradient id="small-tap-glow"><stop offset="0" stop-color="#0fb5ae" stop-opacity="0.38"></stop><stop offset="1" stop-color="#0fb5ae" stop-opacity="0"></stop></radialGradient></defs></svg>
+        <div class="patterns-head">
+            <h2>Feel a few patterns</h2>
+            <p>Tap Feel it on your iPhone to open a haptic in HapticSync, then play it there.</p>
+        </div>
+        <div class="pattern-grid">
+                <div class="pattern-card">
+                    <svg class="timeline-small" viewBox="0 0 260 104" aria-hidden="true"><line class="grid" x1="12" x2="248" y1="18.5" y2="18.5"></line><line class="grid" x1="12" x2="248" y1="49.5" y2="49.5"></line><line class="axis" x1="12" x2="248" y1="80.5" y2="80.5"></line><line class="axis" x1="20.5" x2="20.5" y1="80" y2="85"></line><text class="time" x="20.5" y="96" text-anchor="middle">0 s</text><line class="axis" x1="85.5" x2="85.5" y1="80" y2="85"></line><text class="time" x="85.5" y="96" text-anchor="middle">0.05 s</text><line class="axis" x1="151.5" x2="151.5" y1="80" y2="85"></line><text class="time" x="151.5" y="96" text-anchor="middle">0.10 s</text><line class="axis" x1="216.5" x2="216.5" y1="80" y2="85"></line><text class="time" x="216.5" y="96" text-anchor="middle">0.15 s</text><line class="tap" stroke="url(#small-tap-stem)" x1="20" x2="20" y1="80" y2="36.6" stroke-width="2.5"></line><circle class="tap-head" cx="20" cy="36.6" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="176.71" x2="176.71" y1="80" y2="18" stroke-width="2.5"></line><circle class="tap-head" cx="176.71" cy="18" r="4" stroke-width="2"></circle></svg>
+                    <h3>Success</h3>
+                    <p>Positive, rising confirmation.</p>
+                    <p class="pattern-meta">2 taps, 0.17 s</p>
+                    <p class="pattern-more"><a href="/apps/hapticsync/ahap-patterns/success">Success haptic timing and SwiftUI code</a></p>
+                    <div class="pattern-buttons">
+                        <a class="cta-primary" href="https://kmeletiou.me/hs?h=AQdTdWNjZXNzqgECAACMZAB4yLQ" aria-label="Feel it: Success">Feel it</a>
+                    </div>
+                </div>
+                <div class="pattern-card">
+                    <svg class="timeline-small" viewBox="0 0 260 104" aria-hidden="true"><line class="grid" x1="12" x2="248" y1="18.5" y2="18.5"></line><line class="grid" x1="12" x2="248" y1="49.5" y2="49.5"></line><line class="axis" x1="12" x2="248" y1="80.5" y2="80.5"></line><line class="axis" x1="20.5" x2="20.5" y1="80" y2="85"></line><text class="time" x="20.5" y="96" text-anchor="middle">0 s</text><line class="axis" x1="113.5" x2="113.5" y1="80" y2="85"></line><text class="time" x="113.5" y="96" text-anchor="middle">0.05 s</text><line class="axis" x1="205.5" x2="205.5" y1="80" y2="85"></line><text class="time" x="205.5" y="96" text-anchor="middle">0.10 s</text><line class="tap" stroke="url(#small-tap-stem)" x1="20" x2="20" y1="80" y2="42.8" stroke-width="2.5"></line><circle class="tap-head" cx="20" cy="42.8" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="149.5" x2="149.5" y1="80" y2="24.2" stroke-width="2.5"></line><circle class="tap-head" cx="149.5" cy="24.2" r="4" stroke-width="2"></circle></svg>
+                    <h3>Coin Pickup</h3>
+                    <p>Bright two-note ping.</p>
+                    <p class="pattern-meta">2 taps, 0.12 s</p>
+                    <p class="pattern-more"><a href="/apps/hapticsync/ahap-patterns/coin">Coin Pickup haptic with streaks</a></p>
+                    <div class="pattern-buttons">
+                        <a class="cta-primary" href="https://kmeletiou.me/hs?h=AQtDb2luIFBpY2t1cHgCAAB4yABGtMg" aria-label="Feel it: Coin Pickup">Feel it</a>
+                    </div>
+                </div>
+                <div class="pattern-card">
+                    <svg class="timeline-small" viewBox="0 0 260 104" aria-hidden="true"><line class="grid" x1="12" x2="248" y1="18.5" y2="18.5"></line><line class="grid" x1="12" x2="248" y1="49.5" y2="49.5"></line><line class="axis" x1="12" x2="248" y1="80.5" y2="80.5"></line><line class="axis" x1="20.5" x2="20.5" y1="80" y2="85"></line><text class="time" x="20.5" y="96" text-anchor="middle">0 s</text><line class="axis" x1="113.5" x2="113.5" y1="80" y2="85"></line><text class="time" x="113.5" y="96" text-anchor="middle">0.5 s</text><line class="axis" x1="205.5" x2="205.5" y1="80" y2="85"></line><text class="time" x="205.5" y="96" text-anchor="middle">1.0 s</text><path class="hold" fill="url(#small-hold-fill)" d="M20.00,80L20.00,18.00L20.00,18.00L20.00,18.00L242.00,80.00L242.00,80Z"></path><path class="hold-line" d="M20.00,80L20.00,18.00L20.00,18.00L20.00,18.00L242.00,80.00L242.00,80"></path><path class="hold" fill="url(#small-hold-fill)" d="M57.00,80L57.00,42.80L57.00,42.80L57.00,42.80L242.00,80.00L242.00,80Z"></path><path class="hold-line" d="M57.00,80L57.00,42.80L57.00,42.80L57.00,42.80L242.00,80.00L242.00,80"></path><line class="tap" stroke="url(#small-tap-stem)" x1="20" x2="20" y1="80" y2="18" stroke-width="2.5"></line><circle class="tap-head" cx="20" cy="18" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="84.94" x2="84.94" y1="80" y2="50.86" stroke-width="2.5"></line><circle class="tap-head" cx="84.94" cy="50.86" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="87.53" x2="87.53" y1="80" y2="49.62" stroke-width="2.5"></line><circle class="tap-head" cx="87.53" cy="49.62" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="104.17" x2="104.17" y1="80" y2="55.82" stroke-width="2.5"></line><circle class="tap-head" cx="104.17" cy="55.82" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="115.83" x2="115.83" y1="80" y2="62.64" stroke-width="2.5"></line><circle class="tap-head" cx="115.83" cy="62.64" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="129.15" x2="129.15" y1="80" y2="55.82" stroke-width="2.5"></line><circle class="tap-head" cx="129.15" cy="55.82" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="135.07" x2="135.07" y1="80" y2="61.71" stroke-width="2.5"></line><circle class="tap-head" cx="135.07" cy="61.71" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="148.57" x2="148.57" y1="80" y2="49.93" stroke-width="2.5"></line><circle class="tap-head" cx="148.57" cy="49.93" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="180.58" x2="180.58" y1="80" y2="59.85" stroke-width="2.5"></line><circle class="tap-head" cx="180.58" cy="59.85" r="4" stroke-width="2"></circle></svg>
+                    <h3>Explosion</h3>
+                    <p>Blast, shockwave, fading debris.</p>
+                    <p class="pattern-meta">9 taps, 2 continuous, 1.2 s</p>
+                    <p class="pattern-more"><a href="/apps/hapticsync/ahap-patterns/explosion">Explosion haptic that fades with distance</a></p>
+                    <div class="pattern-buttons">
+                        <a class="cta-primary" href="https://kmeletiou.me/hs?h=AQlFeHBsb3Npb26wCQsAAMgUCQDIALAJAMgJyAF4AOgHAMgAlwFecQAOYrEAWk52AD84bwBITnUAIDuzAElhrQCtAUGR" aria-label="Feel it: Explosion">Feel it</a>
+                    </div>
+                </div>
+                <div class="pattern-card">
+                    <svg class="timeline-small" viewBox="0 0 260 104" aria-hidden="true"><line class="grid" x1="12" x2="248" y1="18.5" y2="18.5"></line><line class="grid" x1="12" x2="248" y1="49.5" y2="49.5"></line><line class="axis" x1="12" x2="248" y1="80.5" y2="80.5"></line><line class="axis" x1="20.5" x2="20.5" y1="80" y2="85"></line><text class="time" x="20.5" y="96" text-anchor="middle">0 s</text><line class="axis" x1="74.5" x2="74.5" y1="80" y2="85"></line><text class="time" x="74.5" y="96" text-anchor="middle">0.5 s</text><line class="axis" x1="128.5" x2="128.5" y1="80" y2="85"></line><text class="time" x="128.5" y="96" text-anchor="middle">1.0 s</text><line class="axis" x1="182.5" x2="182.5" y1="80" y2="85"></line><text class="time" x="182.5" y="96" text-anchor="middle">1.5 s</text><line class="axis" x1="237.5" x2="237.5" y1="80" y2="85"></line><text class="time" x="237.5" y="96" text-anchor="middle">2.0 s</text><path class="hold" fill="url(#small-hold-fill)" d="M25.41,80L25.41,24.20L25.41,24.20L25.41,24.20L242.00,80.00L242.00,80Z"></path><path class="hold-line" d="M25.41,80L25.41,24.20L25.41,24.20L25.41,24.20L242.00,80.00L242.00,80"></path><path class="hold" fill="url(#small-hold-fill)" d="M84.98,80L84.98,80.00L139.12,49.00L139.12,49.00L193.27,80.00L193.27,80Z"></path><path class="hold-line" d="M84.98,80L84.98,80.00L139.12,49.00L139.12,49.00L193.27,80.00L193.27,80"></path><line class="tap" stroke="url(#small-tap-stem)" x1="20" x2="20" y1="80" y2="18" stroke-width="2.5"></line><circle class="tap-head" cx="20" cy="18" r="4" stroke-width="2"></circle></svg>
+                    <h3>Thunder</h3>
+                    <p>A crack and a long rolling rumble.</p>
+                    <p class="pattern-meta">1 tap, 2 continuous, 2.05 s</p>
+                    <p class="pattern-more"><a href="/apps/hapticsync/ahap-patterns/thunder">Thunder haptic, near and far</a></p>
+                    <div class="pattern-buttons">
+                        <a class="cta-primary" href="https://kmeletiou.me/hs?h=AQdUaHVuZGVyghADAADIeAkytArQDwDICaYEZADoB2Rk" aria-label="Feel it: Thunder">Feel it</a>
+                    </div>
+                </div>
+                <div class="pattern-card">
+                    <svg class="timeline-small" viewBox="0 0 260 104" aria-hidden="true"><line class="grid" x1="12" x2="248" y1="18.5" y2="18.5"></line><line class="grid" x1="12" x2="248" y1="49.5" y2="49.5"></line><line class="axis" x1="12" x2="248" y1="80.5" y2="80.5"></line><line class="axis" x1="20.5" x2="20.5" y1="80" y2="85"></line><text class="time" x="20.5" y="96" text-anchor="middle">0 s</text><line class="axis" x1="82.5" x2="82.5" y1="80" y2="85"></line><text class="time" x="82.5" y="96" text-anchor="middle">0.5 s</text><line class="axis" x1="143.5" x2="143.5" y1="80" y2="85"></line><text class="time" x="143.5" y="96" text-anchor="middle">1.0 s</text><line class="axis" x1="205.5" x2="205.5" y1="80" y2="85"></line><text class="time" x="205.5" y="96" text-anchor="middle">1.5 s</text><line class="tap" stroke="url(#small-tap-stem)" x1="20" x2="20" y1="80" y2="18" stroke-width="2.5"></line><circle class="tap-head" cx="20" cy="18" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="50.83" x2="50.83" y1="80" y2="61.4" stroke-width="2.5"></line><circle class="tap-head" cx="50.83" cy="61.4" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="81.67" x2="81.67" y1="80" y2="18" stroke-width="2.5"></line><circle class="tap-head" cx="81.67" cy="18" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="112.5" x2="112.5" y1="80" y2="61.4" stroke-width="2.5"></line><circle class="tap-head" cx="112.5" cy="61.4" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="143.33" x2="143.33" y1="80" y2="18" stroke-width="2.5"></line><circle class="tap-head" cx="143.33" cy="18" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="174.17" x2="174.17" y1="80" y2="61.4" stroke-width="2.5"></line><circle class="tap-head" cx="174.17" cy="61.4" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="205" x2="205" y1="80" y2="18" stroke-width="2.5"></line><circle class="tap-head" cx="205" cy="18" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="235.83" x2="235.83" y1="80" y2="61.4" stroke-width="2.5"></line><circle class="tap-head" cx="235.83" cy="61.4" r="4" stroke-width="2"></circle></svg>
+                    <h3>Four on the Floor</h3>
+                    <p>Kick on every beat, hi-hat between (120 BPM).</p>
+                    <p class="pattern-meta">8 taps, 1.8 s</p>
+                    <p class="pattern-more"><a href="/apps/hapticsync/ahap-patterns/four-on-the-floor">Four on the Floor beat at any tempo</a></p>
+                    <div class="pattern-buttons">
+                        <a class="cta-primary" href="https://kmeletiou.me/hs?h=AhN0yy8tUsjPUyjJSFVwy8nPL-rg42BgOKHB8IvR5gSQwMMCAA" aria-label="Feel it: Four on the Floor">Feel it</a>
+                    </div>
+                </div>
+                <div class="pattern-card">
+                    <svg class="timeline-small" viewBox="0 0 260 104" aria-hidden="true"><line class="grid" x1="12" x2="248" y1="18.5" y2="18.5"></line><line class="grid" x1="12" x2="248" y1="49.5" y2="49.5"></line><line class="axis" x1="12" x2="248" y1="80.5" y2="80.5"></line><line class="axis" x1="20.5" x2="20.5" y1="80" y2="85"></line><text class="time" x="20.5" y="96" text-anchor="middle">0 s</text><line class="axis" x1="105.5" x2="105.5" y1="80" y2="85"></line><text class="time" x="105.5" y="96" text-anchor="middle">0.05 s</text><line class="axis" x1="191.5" x2="191.5" y1="80" y2="85"></line><text class="time" x="191.5" y="96" text-anchor="middle">0.10 s</text><line class="tap" stroke="url(#small-tap-stem)" x1="20" x2="20" y1="80" y2="36.6" stroke-width="2.5"></line><circle class="tap-head" cx="20" cy="36.6" r="4" stroke-width="2"></circle><line class="tap" stroke="url(#small-tap-stem)" x1="156.62" x2="156.62" y1="80" y2="49" stroke-width="2.5"></line><circle class="tap-head" cx="156.62" cy="49" r="4" stroke-width="2"></circle></svg>
+                    <h3>Camera Shutter</h3>
+                    <p>Click of the shutter.</p>
+                    <p class="pattern-meta">2 taps, 0.13 s</p>
+                    <p class="pattern-more"><a href="/apps/hapticsync/ahap-patterns/camera-shutter">Camera Shutter haptic without blurring the photo</a></p>
+                    <div class="pattern-buttons">
+                        <a class="cta-primary" href="https://kmeletiou.me/hs?h=AQ5DYW1lcmEgU2h1dHRlcoIBAgAAjMgAUGSg" aria-label="Feel it: Camera Shutter">Feel it</a>
+                    </div>
+                </div>
+        </div>
+        <p class="patterns-more"><a class="cta-secondary" href="/apps/hapticsync/ahap-patterns/">Browse all 25 free haptics</a></p>
+        <!-- End of pattern cards -->
+
         <div class="feature-list">
             <div class="feature"><h3>Design on a timeline</h3><p>Taps and continuous vibrations with intensity, sharpness and exact fades. Zoom in to the millisecond, with an overview of the whole pattern.</p></div>
             <div class="feature"><h3>Feel it right away</h3><p>Play your pattern on iPhone as you edit, or design on iPad and Mac and play it on a connected iPhone.</p></div>
             <div class="feature"><h3>Sync to sound and video</h3><p>Import audio, video or a Lottie animation, line haptics up frame by frame, or generate them from the beats of your audio.</p></div>
             <div class="feature"><h3>62 ready-made patterns</h3><p>Interface taps, notifications, game effects, impacts, nature and rhythm. Feel them, load them, make them your own.</p></div>
             <div class="feature"><h3>Export for iOS and Android</h3><p>.ahap files for Core Haptics, and Kotlin code and JSON for Android's VibrationEffect.</p></div>
-            <div class="feature"><h3>Pay once</h3><p>Creating, previewing and the library are free, with 3 free exports. HapticSync Pro is a one-time purchase for unlimited exports, on all your devices and your family's.</p></div>
+            <div class="feature"><h3>Pay once</h3><p>Creating and editing are free, with 21 of the 62 library patterns, 10 plays a day and 3 exports. HapticSync Pro is a one-time purchase for the whole library, unlimited plays and exports, and playing on a connected iPhone. It covers all your devices and your family's.</p></div>
         </div>
     </main>
 

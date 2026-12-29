@@ -39,9 +39,12 @@ export async function readHaptic(text) {
     for (let i = 0; i < count; i++) {
         const flags = byte();
         time += seconds();
-        const event = { time, continuous: !!(flags & 1), intensity: unit(), sharpness: unit(), duration: 0 };
+        const event = { time, continuous: !!(flags & 1), intensity: unit(), sharpness: unit(), duration: 0,
+            sustained: !(flags & 2), attack: 0, decay: 0, release: 0, fadeIn: 0, fadeOut: 0 };
         if (event.continuous) event.duration = seconds();
-        for (let skip = (flags & 4 ? 3 : 0) + (flags & 8 ? 2 : 0) + (flags & 16 ? 1 : 0); skip > 0; skip--) byte();
+        if (flags & 4) { event.attack = unit(); event.decay = unit(); event.release = unit(); }
+        if (flags & 8) { event.fadeIn = unit(); event.fadeOut = Math.min(unit(), 1 - event.fadeIn); }
+        if (flags & 16) byte();
         events.push(event);
         duration = Math.max(duration, time + event.duration);
     }
