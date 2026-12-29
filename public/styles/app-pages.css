@@ -155,3 +155,9 @@
 .app-footer a {
     color: var(--text-secondary);
 }
+
+/* App landing pages (tools/app-pages): section headings, screenshots and questions */
+h2.app-section { font-size: 1.35rem; margin: 2.5rem 0 0.5rem; }
+.app-page .shots { margin: 0 0 1rem; }
+.app-faq h3 { font-size: 1.05rem; margin: 1.25rem 0 0.3rem; }
+.app-faq p { color: var(--text-secondary); margin: 0; }

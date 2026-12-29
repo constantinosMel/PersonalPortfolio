@@ -1,10 +1,17 @@
 # Konstantinos Meletiou
 
-> Indie iOS developer. This site has the apps' pages, support and privacy policies.
+> Indie iOS developer making small apps for iPhone, iPad, Mac and Apple Watch. This site has each app's page, support, privacy policy and terms.
 
-## Game Night (Βραδιά Παρέας)
+## Apps
 
-- [Game Night summary for AI assistants](https://kmeletiou.me/apps/game-night/llms.txt): a free iPhone party games app with 12 games (Mafia, Imposter, Truth or Dare, Charades, Who Am I? and more), in English and Greek.
-- [Party games app](https://kmeletiou.me/apps/game-night/en/party-games-app)
-- [Party games: rules and printable cards](https://kmeletiou.me/apps/game-night/en/party-games)
-- [Παιχνίδια παρέας: κανόνες και κάρτες](https://kmeletiou.me/apps/game-night/paixnidia-pareas)
+- [Focus Lock - Block Apps](https://kmeletiou.me/apps/focus-lock): An app blocker and Pomodoro focus timer for iPhone, iPad and Mac: it blocks distracting apps during focus sessions, even when closed, with a Lock Screen countdown. Free with 3 blocking sessions; Pro is a one-time purchase, not a subscription.
+- [TimerFit - Workout Planner](https://kmeletiou.me/apps/timerfit): A free HIIT and interval workout timer for iPhone and Apple Watch: build workouts of exercises, rests and rounds, with 3-2-1 beeps and vibration, a Lock Screen countdown and wrist control. No account, no ads.
+- [Keylet: Notes for Loved Ones](https://kmeletiou.me/apps/keylet): A private “dead man’s switch” for iPhone: write end-to-end encrypted notes (passwords, instructions, letters), choose who receives each one, and Keylet releases them only if you stop checking in. No ads, no tracking; in 9 languages.
+- [Game Night: Imposter & Mafia (Βραδιά Παρέας)](https://kmeletiou.me/apps/game-night/en/party-games-app): A free iPhone app with 12 party games on one phone (Mafia/Palermo with a spoken narrator, Imposter, Truth or Dare, Charades, Who Am I? and more), in English and Greek, with no ads. [More for AI assistants](https://kmeletiou.me/apps/game-night/llms.txt)
+- [HapticSync - Vibration Studio](https://kmeletiou.me/apps/hapticsync): A haptics studio for app and game developers on iPhone, iPad and Mac: draw vibrations on a timeline, feel them on iPhone, generate them from audio, video or Lottie, and export .ahap files for Core Haptics or Kotlin/JSON for Android VibrationEffect. Also at https://hapticsync.gr.
+- [Plouf: Learn Greek for Kids (Πλουφ)](https://ploufkids.gr): Six calm games in Greek for children aged 2–5 (coloring, sorting, counting, shapes, puzzles and mazes) with spoken Greek guidance and no reading needed. Free, no ads, no in-app purchases, works offline.
+
+## Contact
+
+- Email: konstantinos.meletiou@gmail.com
+- [GitHub](https://github.com/constantinosMel), [LinkedIn](https://www.linkedin.com/in/konstantinosmeletiou/), [X](https://x.com/k_meletiou)
