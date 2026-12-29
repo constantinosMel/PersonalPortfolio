@@ -13,7 +13,7 @@
   function cardHTML(c) {
     if (c.html) return c.html;
     if (c.list) {
-      return `<div class="card list"><div class="top">${esc(c.top)}</div><div class="text">${esc(c.text)}</div>
+      return `<div class="card list ${c.kind ?? ''}"><div class="top">${esc(c.top)}</div><div class="text">${esc(c.text)}</div>
         <ol class="${c.list.length > 16 ? 'three' : c.list.length > 10 ? 'two' : ''}">${c.list.map(a => `<li>${esc(a)}</li>`).join('')}</ol>${brand}</div>`;
     }
     return `<div class="card${c.kind ? ' ' + c.kind : ''}"><div class="top">${esc(c.top)}</div>

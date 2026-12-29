@@ -66,3 +66,7 @@ h1 { hyphens: auto; }
 .small-print { font-size: .85rem; color: var(--ink2); }
 .steps + h3 { margin-top: 1.2rem; }
 .steps.ideas li { counter-increment: none; padding-left: 1rem; } .steps.ideas li::before { content: none; } .steps.ideas h3 a { color: var(--ink); }
+
+/* Put It Another Way! example card */
+.sample-card ul.forbidden { list-style: none; padding-left: 0; margin: 4px 0 0; }
+.sample-card ul.forbidden li { color: #d64545; font-weight: 700; }

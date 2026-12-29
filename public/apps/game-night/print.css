@@ -40,3 +40,8 @@ body { margin: 0; background: #EAF0FA; color: var(--ink); font: 16px/1.5 ui-roun
   .card { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
 @media screen and (max-width: 840px) { .sheet { zoom: .45; } }
+
+/* Put It Another Way!: the forbidden words, red, unnumbered */
+.card.forbidden .text { font-size: 15pt; text-align: center; margin: 6pt 0 8pt; }
+.card.forbidden ol { list-style: none; padding-left: 0; text-align: center; columns: 1; }
+.card.forbidden ol li { color: #d64545; font-weight: 700; font-size: 12pt; line-height: 1.5; }
